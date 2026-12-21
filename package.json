@@ -1,0 +1,22 @@
+{
+  "name": "video",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "doctor": "hyperframes doctor",
+    "preview": "./scripts/animate.sh preview starter",
+    "check": "./scripts/animate.sh check starter",
+    "render": "./scripts/animate.sh render starter",
+    "cut": "./scripts/cut.sh",
+    "caption": "./scripts/caption.sh",
+    "voiceover": "./scripts/voiceover.sh"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "hyperframes": "^0.10.56"
+  }
+}

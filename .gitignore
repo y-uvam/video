@@ -1,0 +1,55 @@
+# Dependencies & Python environments
+node_modules/
+animations/*/node_modules/
+animations/*/vendor/
+.venv/
+__pycache__/
+*.py[cod]
+
+# HyperFrames runtime caches & render artifacts
+.hyperframes/
+animations/*/.hyperframes/
+.cache/
+
+# Raw footage, generated media & exports (keep empty folder placeholders)
+raw videos/*
+!raw videos/.gitkeep
+style reference/*
+!style reference/.gitkeep
+export/*
+!export/.gitkeep
+audio/*
+!audio/.gitkeep
+captions/*
+!captions/.gitkeep
+
+# Media & generated audio/video outputs anywhere in repo
+*.mp4
+*.webm
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.aac
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.srt
+*.vtt
+*.tsv
+audio_events.json
+
+# OS / editor / environment files
+.DS_Store
+._*
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
