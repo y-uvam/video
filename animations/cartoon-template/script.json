@@ -1,0 +1,21 @@
+{
+  "part": 1,
+  "title": "Bal Hanuman aur Suraj",
+  "mood": "krishna",
+  "seed": 20261224,
+  "title_lead": 0.15,
+  "end_pad": 0.6,
+  "min_duration": 28.0,
+  "lines": [
+    { "speaker": "child",   "text": "माँ! देखो, आसमान में कितना बड़ा आम है!", "pause": 0.25 },
+    { "speaker": "anjana",  "text": "नहीं बेटा, वह आम नहीं, सूर्य देव हैं!", "pause": 0.25 },
+    { "speaker": "child",   "text": "मुझे भूख लगी है! मैं अभी उसे खाकर आता हूँ!", "pause": 0.25 },
+    { "speaker": "narrator","text": "और बाल हनुमान आसमान की ओर उड़ चले!", "pause": 0.25 },
+    { "speaker": "child",   "text": "रुको आम! मैं आ रहा हूँ!", "pause": 0.25 },
+    { "speaker": "surya", "text": "अरे! यह छोटा वानर मेरी ओर क्यों आ रहा है?", "pause": 0.25 },
+    { "speaker": "child",   "text": "बस! अब तुम मेरे हाथ में हो!", "pause": 0.25 },
+    { "speaker": "anjana",  "text": "हनुमान! वापस आओ बेटा!", "pause": 0.25 },
+    { "speaker": "child",   "text": "यह गड़गड़ाहट कैसी है?", "pause": 0.25 },
+    { "speaker": "narrator","text": "फिर इंद्र देव ने क्या किया? Part 2 में देखो!", "pause": 0.25 }
+  ]
+}

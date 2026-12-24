@@ -1,0 +1,141 @@
+{
+  "duration": 86.2,
+  "mood": "mythology-epic",
+  "lines": [
+    {
+      "line": 1,
+      "speaker": "kaalvakra",
+      "text": "अब इस दुनिया में कोई यज्ञ नहीं होगा!",
+      "start": 17.85,
+      "end": 20.25,
+      "emotion": "angry",
+      "voiceDur": 2.568
+    },
+    {
+      "line": 2,
+      "speaker": "kaalvakra",
+      "text": "कोई भगवान की पूजा नहीं करेगा!",
+      "start": 20.85,
+      "end": 22.85,
+      "emotion": "angry",
+      "voiceDur": 2.006
+    },
+    {
+      "line": 3,
+      "speaker": "kaalvakra",
+      "text": "इस संसार में सिर्फ मेरा नाम लिया जाएगा!",
+      "start": 23.45,
+      "end": 25.85,
+      "emotion": "angry",
+      "voiceDur": 2.411
+    },
+    {
+      "line": 4,
+      "speaker": "rishi",
+      "text": "अब हमें भगवान श्री कृष्ण के पास द्वारका जाना होगा।",
+      "start": 29.05,
+      "end": 31.85,
+      "emotion": "sad",
+      "voiceDur": 3.147
+    },
+    {
+      "line": 5,
+      "speaker": "rishi",
+      "text": "केवल वही हमें इस असुर के आतंक से बचा सकते हैं।",
+      "start": 32.45,
+      "end": 35.25,
+      "emotion": "sad",
+      "voiceDur": 3.073
+    },
+    {
+      "line": 6,
+      "speaker": "krishna",
+      "text": "हे ऋषियों! आप सभी इतने परेशान क्यों हैं?",
+      "start": 48.85,
+      "end": 51.65,
+      "emotion": "warm",
+      "voiceDur": 2.808
+    },
+    {
+      "line": 7,
+      "speaker": "krishna",
+      "text": "मुझे बताइए, क्या हुआ है?",
+      "start": 52.25,
+      "end": 53.85,
+      "emotion": "warm",
+      "voiceDur": 1.743
+    },
+    {
+      "line": 8,
+      "speaker": "rishi",
+      "text": "हे प्रभु! कालवक्र नाम के एक असुर ने",
+      "start": 54.45,
+      "end": 57.6,
+      "emotion": "sad",
+      "voiceDur": 3.163
+    },
+    {
+      "line": 9,
+      "speaker": "rishi",
+      "text": "पूरी दुनिया में आतंक मचा रखा है। वह हमें यज्ञ नहीं करने देता।",
+      "start": 58.15,
+      "end": 63.1,
+      "emotion": "sad",
+      "voiceDur": 5.048
+    },
+    {
+      "line": 10,
+      "speaker": "rishi",
+      "text": "जब भी हम पूजा या तपस्या करने बैठते हैं,",
+      "start": 63.65,
+      "end": 66.2,
+      "emotion": "sad",
+      "voiceDur": 2.629
+    },
+    {
+      "line": 11,
+      "speaker": "rishi",
+      "text": "वह अपनी सेना के साथ आकर सब कुछ नष्ट कर देता है।",
+      "start": 66.75,
+      "end": 70.0,
+      "emotion": "sad",
+      "voiceDur": 3.495
+    },
+    {
+      "line": 12,
+      "speaker": "rishi",
+      "text": "उसकी ताकत के सामने कोई नहीं टिक पा रहा।",
+      "start": 70.55,
+      "end": 72.9,
+      "emotion": "sad",
+      "voiceDur": 2.526
+    },
+    {
+      "line": 13,
+      "speaker": "rishi",
+      "text": "अब आप ही हमारी रक्षा कर सकते हैं।",
+      "start": 73.45,
+      "end": 75.5,
+      "emotion": "sad",
+      "voiceDur": 2.131
+    },
+    {
+      "line": 14,
+      "speaker": "krishna",
+      "text": "आप सभी चिंता मत कीजिए। अब उस असुर का आतंक ज्यादा दिन तक नहीं चलेगा।",
+      "start": 76.05,
+      "end": 80.9,
+      "emotion": "warm",
+      "voiceDur": 4.894
+    },
+    {
+      "line": 15,
+      "speaker": "krishna",
+      "text": "मैं जल्द ही उसका अंत करूंगा।",
+      "start": 81.45,
+      "end": 85.9,
+      "emotion": "warm",
+      "voiceDur": 2.51
+    }
+  ]
+}

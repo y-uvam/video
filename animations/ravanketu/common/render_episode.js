@@ -220,6 +220,71 @@ export function mountEpisode(cfg) {
     ctx.restore();
   }
 
+  // Hindi subtitles + hook text, central safe zone only (0.62–0.78H):
+  // clear of the phone notch (top) and Instagram profile/caption UI (bottom).
+  function wrapLines(text, maxWidth, font) {
+    ctx.font = font;
+    const words = String(text).split(/\s+/);
+    const lines = [];
+    let line = '';
+    for (const w of words) {
+      const test = line ? line + ' ' + w : w;
+      if (ctx.measureText(test).width > maxWidth && line) { lines.push(line); line = w; }
+      else line = test;
+    }
+    if (line) lines.push(line);
+    return lines;
+  }
+  function drawSafeText(text, cy, font, fill) {
+    const lines = wrapLines(text, W * 0.86, font).slice(0, 2);
+    ctx.font = font;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    const lh = parseInt(font.match(/(\d+)px/)[1], 10) * 1.22;
+    const blockH = lines.length * lh;
+    const widest = Math.max(...lines.map((l) => ctx.measureText(l).width));
+    ctx.fillStyle = 'rgba(10,6,10,0.62)';
+    ctx.beginPath();
+    ctx.roundRect(W / 2 - widest / 2 - 32, cy - blockH / 2 - 18, widest + 64, blockH + 36, 24);
+    ctx.fill();
+    lines.forEach((l, i) => {
+      const y = cy - blockH / 2 + lh * (i + 0.5);
+      ctx.lineWidth = 8;
+      ctx.strokeStyle = 'rgba(16,8,4,0.92)';
+      ctx.strokeText(l, W / 2, y);
+      ctx.fillStyle = fill;
+      ctx.fillText(l, W / 2, y);
+    });
+  }
+  function drawHook(t) {
+    const hook = cfg.hook;
+    if (!hook) return;
+    const text = typeof hook === 'string' ? hook : hook.text;
+    const start = typeof hook === 'string' ? 0 : hook.start ?? 0;
+    const end = typeof hook === 'string' ? 2.2 : hook.end ?? 2.2;
+    if (t < start || t > end) return;
+    const a = smoothstep(start, start + 0.25, t) * (1 - smoothstep(end - 0.35, end, t));
+    ctx.save();
+    ctx.globalAlpha = a;
+    drawSafeText(text, H * 0.3, '800 62px "Noto Sans Devanagari", sans-serif', '#ffe9a8');
+    ctx.restore();
+  }
+  function drawSubtitles(t) {
+    // cfg.subtitles or cfg.timing.lines: [{start, end, text}]. Long narration
+    // lines are chunked (~7 words) and shown sequentially inside their window.
+    const subs = cfg.subtitles || cfg.timing?.lines || [];
+    const sub = subs.find((s) => t >= s.start && t <= s.end);
+    if (!sub) return;
+    if (t >= DURATION - 2.6 && cfg.endLabel) return; // end card owns the safe zone
+    const words = String(sub.text).split(/\s+/);
+    const chunkSize = 7;
+    const chunks = [];
+    for (let i = 0; i < words.length; i += chunkSize) chunks.push(words.slice(i, i + chunkSize).join(' '));
+    const p = clamp01((t - sub.start) / Math.max(0.1, sub.end - sub.start));
+    const chunk = chunks[Math.min(chunks.length - 1, Math.floor(p * chunks.length))];
+    drawSafeText(chunk, H * 0.7, '700 52px "Noto Sans Devanagari", sans-serif', '#ffffff');
+  }
+
   function drawEndCard(t) {
     if (!cfg.endLabel) return;
     const startT = DURATION - 2.6;
@@ -227,19 +292,21 @@ export function mountEpisode(cfg) {
     const a = smoothstep(startT, startT + 0.8, t);
     ctx.save();
     ctx.globalAlpha = a;
-    const g = ctx.createLinearGradient(0, H * 0.68, 0, H);
+    const g = ctx.createLinearGradient(0, H * 0.55, 0, H);
     g.addColorStop(0, 'rgba(0,0,0,0)');
-    g.addColorStop(0.5, 'rgba(8,4,14,0.72)');
-    g.addColorStop(1, 'rgba(4,2,8,0.92)');
+    g.addColorStop(0.55, 'rgba(8,4,14,0.62)');
+    g.addColorStop(1, 'rgba(4,2,8,0.88)');
     ctx.fillStyle = g;
-    ctx.fillRect(0, H * 0.68, W, H * 0.32);
+    ctx.fillRect(0, H * 0.55, W, H * 0.45);
 
+    // Safe zone: centred at 0.72H, above Instagram profile/caption UI.
     ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
     ctx.shadowColor = 'rgba(255, 165, 32, 0.85)';
     ctx.shadowBlur = 18;
     ctx.fillStyle = '#ffe290';
-    ctx.font = 'bold 42px Georgia, serif';
-    ctx.fillText(cfg.endLabel, W * 0.5, H * 0.865);
+    ctx.font = 'bold 46px "Noto Sans Devanagari", Georgia, serif';
+    ctx.fillText(cfg.endLabel, W * 0.5, H * 0.72);
     ctx.restore();
   }
 
@@ -296,6 +363,8 @@ export function mountEpisode(cfg) {
     }
 
     drawTitleCard(t);
+    drawHook(t);
+    drawSubtitles(t);
     drawEndCard(t);
   }
 

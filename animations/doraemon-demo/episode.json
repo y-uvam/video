@@ -1,0 +1,709 @@
+{
+  "id": "doraemon-demo",
+  "title": "डोरेमॉन और कहीं भी दरवाज़ा",
+  "part": 1,
+  "partLabel": "DEMO • PART 1",
+  "route": "C",
+  "width": 1080,
+  "height": 1920,
+  "duration": 31.75,
+  "seed": 20261224,
+  "hook": {
+    "start": 0,
+    "end": 2.0,
+    "text": "परीक्षा कल है, होमवर्क गायब!"
+  },
+  "cliffhanger": "मेहनत ही सबसे बड़ा गैजेट है!",
+  "endCard": {
+    "start": 29.98,
+    "text": "मेहनत ही असली गैजेट है!"
+  },
+  "characters": {
+    "doraemon": {
+      "kind": "robotCat",
+      "name": "डोरेमॉन",
+      "outfit": "#2a7fd4",
+      "accent": "#e23b3b",
+      "skin": "#ffffff",
+      "hair": "#2a7fd4",
+      "cloth": "#ffffff",
+      "eyeColor": "#1c110a"
+    },
+    "boy": {
+      "kind": "boy",
+      "name": "नोबिता जैसा लड़का",
+      "child": true,
+      "glasses": true,
+      "shorts": true,
+      "sleeves": true,
+      "skin": "#f2c79b",
+      "hair": "#1d120c",
+      "outfit": "#f7c948",
+      "cloth": "#2a5fa8",
+      "accent": "#e23b3b",
+      "shoes": "#2a5fa8",
+      "eyeColor": "#2a1608"
+    }
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0.0,
+      "end": 3.17,
+      "background": "room",
+      "characters": [
+        {
+          "id": "boy",
+          "x0": 0.5,
+          "x1": 0.5,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.43,
+          "facing": 1,
+          "pose": "scared",
+          "expression": "surprised",
+          "action": "bounce",
+          "speaking": true,
+          "emotion": "sweat"
+        }
+      ],
+      "fx": [],
+      "actionBeats": [
+        "boy panics",
+        "arms up in shock"
+      ],
+      "props": [],
+      "camera": {
+        "zoom0": 1.05,
+        "zoom1": 1.13,
+        "shake": 4
+      },
+      "dialogue": {
+        "speaker": "boy",
+        "text": "होमवर्क भूल गया! कल परीक्षा है!",
+        "start": 0.18,
+        "end": 2.85,
+        "emotion": "panic",
+        "intensity": 1.25
+      },
+      "transition": "pop",
+      "framing": "closeup"
+    },
+    {
+      "id": "s02",
+      "start": 3.17,
+      "end": 6.19,
+      "background": "room",
+      "characters": [
+        {
+          "id": "doraemon",
+          "x0": 0.1,
+          "x1": 0.33,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.46,
+          "facing": 1,
+          "pose": "wave",
+          "expression": "happy",
+          "action": "walk",
+          "speaking": true
+        },
+        {
+          "id": "boy",
+          "x0": 0.68,
+          "x1": 0.68,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.43,
+          "facing": 1,
+          "pose": "idle",
+          "expression": "surprised",
+          "action": "bounce",
+          "speaking": false,
+          "emotion": "stars"
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "actionBeats": [
+        "doraemon walks in waving",
+        "boy reacts"
+      ],
+      "props": [],
+      "camera": {
+        "zoom0": 1.02,
+        "zoom1": 1.08,
+        "panX": -8
+      },
+      "dialogue": {
+        "speaker": "doraemon",
+        "text": "घबराओ मत! मैं आ गया हूँ!",
+        "start": 3.35,
+        "end": 5.87,
+        "emotion": "happy",
+        "intensity": 1.1
+      },
+      "transition": "whip",
+      "framing": "medium"
+    },
+    {
+      "id": "s03",
+      "start": 6.19,
+      "end": 8.62,
+      "background": "room",
+      "characters": [
+        {
+          "id": "boy",
+          "x0": 0.35,
+          "x1": 0.37,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.43,
+          "facing": 1,
+          "pose": "pray",
+          "expression": "sad",
+          "action": "bounce",
+          "speaking": true
+        },
+        {
+          "id": "doraemon",
+          "x0": 0.68,
+          "x1": 0.66,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.46,
+          "facing": -1,
+          "pose": "idle",
+          "expression": "neutral",
+          "action": "bounce",
+          "speaking": false
+        }
+      ],
+      "fx": [],
+      "actionBeats": [
+        "boy begs with folded hands",
+        "doraemon listens"
+      ],
+      "props": [],
+      "camera": {
+        "zoom0": 1.06,
+        "zoom1": 1.12
+      },
+      "dialogue": {
+        "speaker": "boy",
+        "text": "डोरेमॉन, कोई गैजेट निकालो ना!",
+        "start": 6.37,
+        "end": 8.3,
+        "emotion": "sad",
+        "intensity": 0.9
+      },
+      "transition": "cut",
+      "framing": "reaction"
+    },
+    {
+      "id": "s04",
+      "start": 8.62,
+      "end": 11.48,
+      "background": "room",
+      "characters": [
+        {
+          "id": "doraemon",
+          "x0": 0.3,
+          "x1": 0.3,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.46,
+          "facing": 1,
+          "pose": "pocket",
+          "expression": "happy",
+          "action": "bounce",
+          "speaking": true,
+          "emotion": "stars"
+        },
+        {
+          "id": "boy",
+          "x0": 0.58,
+          "x1": 0.58,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.43,
+          "facing": 1,
+          "pose": "idle",
+          "expression": "surprised",
+          "action": "bounce",
+          "speaking": false
+        }
+      ],
+      "fx": [
+        "sparkles",
+        "impact"
+      ],
+      "actionBeats": [
+        "rummages in pocket",
+        "anywhere door appears"
+      ],
+      "props": [
+        {
+          "type": "door",
+          "x": 0.83,
+          "ground": 0.88,
+          "scale": 0.52,
+          "appear": 0.5,
+          "open": 0.3
+        }
+      ],
+      "camera": {
+        "zoom0": 1.03,
+        "zoom1": 1.11,
+        "shake": 3
+      },
+      "dialogue": {
+        "speaker": "doraemon",
+        "text": "ये लो... कहीं भी दरवाज़ा!",
+        "start": 8.8,
+        "end": 11.16,
+        "emotion": "excited",
+        "intensity": 1.2
+      },
+      "transition": "pop",
+      "framing": "medium"
+    },
+    {
+      "id": "s05",
+      "start": 11.48,
+      "end": 14.47,
+      "background": "room",
+      "characters": [
+        {
+          "id": "doraemon",
+          "x0": 0.3,
+          "x1": 0.32,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.46,
+          "facing": 1,
+          "pose": "point",
+          "expression": "happy",
+          "action": "bounce",
+          "speaking": true
+        },
+        {
+          "id": "boy",
+          "x0": 0.58,
+          "x1": 0.6,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.43,
+          "facing": 1,
+          "pose": "raise",
+          "expression": "happy",
+          "action": "bounce",
+          "speaking": false
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "actionBeats": [
+        "points at door",
+        "boy cheers"
+      ],
+      "props": [
+        {
+          "type": "door",
+          "x": 0.83,
+          "ground": 0.88,
+          "scale": 0.52,
+          "open": 0.35
+        }
+      ],
+      "camera": {
+        "zoom0": 1.05,
+        "zoom1": 1.1
+      },
+      "dialogue": {
+        "speaker": "doraemon",
+        "text": "ये सीधा लाइब्रेरी ले जाएगा, चलो!",
+        "start": 11.66,
+        "end": 14.15,
+        "emotion": "happy",
+        "intensity": 1.05
+      },
+      "transition": "cut",
+      "framing": "medium"
+    },
+    {
+      "id": "s06",
+      "start": 14.47,
+      "end": 17.02,
+      "background": "room",
+      "characters": [
+        {
+          "id": "doraemon",
+          "x0": 0.3,
+          "x1": 0.54,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.46,
+          "facing": 1,
+          "pose": "point",
+          "expression": "happy",
+          "action": "walk",
+          "speaking": true
+        },
+        {
+          "id": "boy",
+          "x0": 0.52,
+          "x1": 0.74,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.43,
+          "facing": 1,
+          "pose": "idle",
+          "expression": "happy",
+          "action": "walk",
+          "speaking": false
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "actionBeats": [
+        "both walk to door",
+        "door opens wider"
+      ],
+      "props": [
+        {
+          "type": "door",
+          "x": 0.85,
+          "ground": 0.88,
+          "scale": 0.54,
+          "open": 0.75
+        }
+      ],
+      "camera": {
+        "zoom0": 1.02,
+        "zoom1": 1.09,
+        "panX": -14
+      },
+      "dialogue": {
+        "speaker": "doraemon",
+        "text": "दरवाज़ा खोलो, अंदर चलो!",
+        "start": 14.65,
+        "end": 16.7,
+        "emotion": "excited",
+        "intensity": 1.15
+      },
+      "transition": "doorWipe",
+      "framing": "wide"
+    },
+    {
+      "id": "s07",
+      "start": 17.02,
+      "end": 19.86,
+      "background": "library",
+      "characters": [
+        {
+          "id": "doraemon",
+          "x0": 0.3,
+          "x1": 0.42,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.46,
+          "facing": 1,
+          "pose": "wave",
+          "expression": "happy",
+          "action": "walk",
+          "speaking": false
+        },
+        {
+          "id": "boy",
+          "x0": 0.6,
+          "x1": 0.68,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.43,
+          "facing": 1,
+          "pose": "raise",
+          "expression": "happy",
+          "action": "bounce",
+          "speaking": true,
+          "emotion": "stars"
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "actionBeats": [
+        "step into library",
+        "boy amazed"
+      ],
+      "props": [
+        {
+          "type": "door",
+          "x": 0.15,
+          "ground": 0.88,
+          "scale": 0.5,
+          "open": 0.6
+        }
+      ],
+      "camera": {
+        "zoom0": 1.03,
+        "zoom1": 1.1
+      },
+      "dialogue": {
+        "speaker": "boy",
+        "text": "वाह! किताबें ही किताबें!",
+        "start": 17.2,
+        "end": 19.54,
+        "emotion": "surprised",
+        "intensity": 1.2
+      },
+      "transition": "doorWipe",
+      "framing": "medium"
+    },
+    {
+      "id": "s08",
+      "start": 19.86,
+      "end": 21.94,
+      "background": "library",
+      "characters": [
+        {
+          "id": "boy",
+          "x0": 0.4,
+          "x1": 0.4,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.43,
+          "facing": 1,
+          "pose": "hold",
+          "expression": "happy",
+          "action": "bounce",
+          "speaking": true,
+          "emotion": "heart"
+        },
+        {
+          "id": "doraemon",
+          "x0": 0.72,
+          "x1": 0.7,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.46,
+          "facing": -1,
+          "pose": "point",
+          "expression": "happy",
+          "action": "bounce",
+          "speaking": false
+        }
+      ],
+      "fx": [],
+      "actionBeats": [
+        "boy holds book",
+        "doraemon encourages"
+      ],
+      "props": [
+        {
+          "type": "book",
+          "x": 0.46,
+          "ground": 0.73,
+          "scale": 0.27,
+          "front": true
+        }
+      ],
+      "camera": {
+        "zoom0": 1.06,
+        "zoom1": 1.13
+      },
+      "dialogue": {
+        "speaker": "boy",
+        "text": "अब मैं जल्दी से पढ़ लूँगा!",
+        "start": 20.04,
+        "end": 21.62,
+        "emotion": "happy",
+        "intensity": 1.05
+      },
+      "transition": "cut",
+      "framing": "reaction"
+    },
+    {
+      "id": "s09",
+      "start": 21.94,
+      "end": 24.71,
+      "background": "library",
+      "characters": [
+        {
+          "id": "boy",
+          "x0": 0.36,
+          "x1": 0.36,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.43,
+          "facing": 1,
+          "pose": "idle",
+          "expression": "sad",
+          "action": "crouch",
+          "speaking": true,
+          "emotion": "zzz"
+        },
+        {
+          "id": "doraemon",
+          "x0": 0.72,
+          "x1": 0.72,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.46,
+          "facing": -1,
+          "pose": "scared",
+          "expression": "surprised",
+          "action": "bounce",
+          "speaking": false,
+          "emotion": "question"
+        }
+      ],
+      "fx": [],
+      "actionBeats": [
+        "boy gets sleepy",
+        "doraemon shocked"
+      ],
+      "props": [
+        {
+          "type": "book",
+          "x": 0.41,
+          "ground": 0.76,
+          "scale": 0.25,
+          "front": true
+        }
+      ],
+      "camera": {
+        "zoom0": 1.08,
+        "zoom1": 1.12
+      },
+      "dialogue": {
+        "speaker": "boy",
+        "text": "लेकिन... नींद आ रही है!",
+        "start": 22.12,
+        "end": 24.39,
+        "emotion": "sleepy",
+        "intensity": 0.7
+      },
+      "transition": "whip",
+      "framing": "closeup"
+    },
+    {
+      "id": "s10",
+      "start": 24.71,
+      "end": 27.83,
+      "background": "library",
+      "characters": [
+        {
+          "id": "doraemon",
+          "x0": 0.34,
+          "x1": 0.36,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.46,
+          "facing": 1,
+          "pose": "point",
+          "expression": "happy",
+          "action": "bounce",
+          "speaking": true
+        },
+        {
+          "id": "boy",
+          "x0": 0.66,
+          "x1": 0.66,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.43,
+          "facing": -1,
+          "pose": "raise",
+          "expression": "happy",
+          "action": "bounce",
+          "speaking": false,
+          "emotion": "heart"
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "actionBeats": [
+        "doraemon gives moral",
+        "boy cheers"
+      ],
+      "props": [],
+      "camera": {
+        "zoom0": 1.05,
+        "zoom1": 1.12
+      },
+      "dialogue": {
+        "speaker": "doraemon",
+        "text": "गैजेट मदद करेगा, पढ़ना तुम्हें ही होगा!",
+        "start": 24.89,
+        "end": 27.51,
+        "emotion": "warm",
+        "intensity": 0.9
+      },
+      "transition": "cut",
+      "framing": "medium"
+    },
+    {
+      "id": "s11",
+      "start": 27.83,
+      "end": 31.75,
+      "background": "library",
+      "characters": [
+        {
+          "id": "doraemon",
+          "x0": 0.34,
+          "x1": 0.34,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.46,
+          "facing": 1,
+          "pose": "wave",
+          "expression": "happy",
+          "action": "bounce",
+          "speaking": false
+        },
+        {
+          "id": "boy",
+          "x0": 0.66,
+          "x1": 0.66,
+          "ground0": 0.87,
+          "ground1": 0.87,
+          "scale": 0.43,
+          "facing": -1,
+          "pose": "wave",
+          "expression": "happy",
+          "action": "bounce",
+          "speaking": false
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "actionBeats": [
+        "both wave goodbye",
+        "end card"
+      ],
+      "props": [],
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.1
+      },
+      "dialogue": {
+        "speaker": "narrator",
+        "text": "मेहनत ही सबसे बड़ा गैजेट है!",
+        "start": 28.01,
+        "end": 29.93,
+        "emotion": "warm",
+        "intensity": 0.95
+      },
+      "transition": "fade",
+      "framing": "medium"
+    }
+  ],
+  "profile": "kids",
+  "followHook": "Follow करो — Part 2 जल्द!"
+}

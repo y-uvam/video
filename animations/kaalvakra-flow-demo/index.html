@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="hi" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Kaalvakra Flow Demo — frame-by-frame proof</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #14100c; }
+      #root, .clip, #scene-canvas { display: block; width: 1080px; height: 1920px; position: absolute; inset: 0; }
+    </style>
+    <script src="../cartoon-template/gsap.min.js"></script>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="11" data-width="1080" data-height="1920">
+      <div id="stage" class="clip" data-start="0" data-duration="11" data-track-index="0">
+        <canvas id="scene-canvas" width="1080" height="1920"></canvas>
+      </div>
+    </div>
+    <script type="module">
+      import { mountCartoon } from '../cartoon-common/cartoon_engine.js';
+      const cfg = await fetch('./episode.json').then((r) => r.json());
+      mountCartoon(cfg);
+    </script>
+  </body>
+</html>

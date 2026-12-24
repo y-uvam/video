@@ -9,7 +9,7 @@
       html, body { width: 1080px; height: 1920px; overflow: hidden; background: #050308; }
       #root, .clip, #scene-canvas { display: block; width: 1080px; height: 1920px; position: absolute; inset: 0; }
     </style>
-    <script src="./common/gsap.min.js"></script>
+    <script src="../common/gsap.min.js"></script>
   </head>
   <body>
     <div id="root" data-composition-id="main" data-start="0" data-duration="52.87" data-width="1080" data-height="1920">
@@ -18,7 +18,7 @@
       </div>
     </div>
     <script type="module">
-      import { mountEpisode } from './common/render_episode.js';
+      import { mountEpisode } from '../common/render_episode.js';
       mountEpisode({
         partLabel: 'PART 1',
         title: 'The Dangerous Boon',
@@ -26,11 +26,13 @@
         duration: 52.87,
         seamTime: 20.5,
         seed: 101,
+        hook: { text: "रावणकेतु को मिला खतरनाक वरदान!", start: 0, end: 2.2 },
+        subtitles: [{"start": 2.4, "end": 19.94, "text": "बहुत समय पहले, रावणकेतु नाम का एक शक्तिशाली असुर रहता था। उसके मन में तीनों लोकों पर राज करने की इच्छा थी। अपनी इच्छा पूरी करने के लिए उसने भगवान शिव को प्रसन्न करने की कठोर तपस्या शुरू कर दी।"}, {"start": 21.04, "end": 31.781, "text": "प्रभु! मुझे ऐसा वरदान दीजिए कि जब तक सूर्य की रोशनी मेरे शरीर पर पड़े, कोई अस्त्र मुझे पराजित न कर सके।"}, {"start": 32.531, "end": 39.528, "text": "तथास्तु! लेकिन याद रखना, हर वरदान के साथ एक जिम्मेदारी भी आती है।"}, {"start": 40.378, "end": 48.966, "text": "वरदान मिलते ही रावणकेतु की शक्ति कई गुना बढ़ गई। लेकिन उसके मन में अब केवल अहंकार था।"}],
         shots: [
-          { src: './assets/p1_01_mountain_tapasya.jpg', start: 0.0,  end: 20.6, z0: 1.03, z1: 1.15, y0: 12,  y1: -24, fx: 'purple_aura' },
-          { src: './assets/p1_02_shiva_appears.jpg',    start: 20.6, end: 32.5, z0: 1.04, z1: 1.13, y0: -18, y1: 16,  fx: 'divine_blue' },
-          { src: './assets/p1_03_boon_energy.jpg',      start: 32.5, end: 43.2, z0: 1.03, z1: 1.15, y0: 0,   y1: -18, fx: 'golden_aura' },
-          { src: './assets/p1_04_cliffhanger_laugh.jpg',start: 43.2, end: 52.87,z0: 1.02, z1: 1.16, y0: 8,   y1: -14, fx: 'purple_aura', shake: 6 },
+          { src: '../assets/p1_01_mountain_tapasya.jpg', start: 0.0,  end: 20.6, z0: 1.03, z1: 1.15, y0: 12,  y1: -24, fx: 'purple_aura' },
+          { src: '../assets/p1_02_shiva_appears.jpg',    start: 20.6, end: 32.5, z0: 1.04, z1: 1.13, y0: -18, y1: 16,  fx: 'divine_blue' },
+          { src: '../assets/p1_03_boon_energy.jpg',      start: 32.5, end: 43.2, z0: 1.03, z1: 1.15, y0: 0,   y1: -18, fx: 'golden_aura' },
+          { src: '../assets/p1_04_cliffhanger_laugh.jpg',start: 43.2, end: 52.87,z0: 1.02, z1: 1.16, y0: 8,   y1: -14, fx: 'purple_aura', shake: 6 },
         ],
       });
     </script>

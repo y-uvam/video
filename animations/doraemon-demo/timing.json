@@ -1,0 +1,105 @@
+{
+  "duration": 31.75,
+  "mood": "kids-cheerful",
+  "lines": [
+    {
+      "line": 1,
+      "speaker": "boy",
+      "text": "होमवर्क भूल गया! कल परीक्षा है!",
+      "start": 0.18,
+      "end": 2.85,
+      "emotion": "panic",
+      "voiceDur": 2.528
+    },
+    {
+      "line": 2,
+      "speaker": "doraemon",
+      "text": "घबराओ मत! मैं आ गया हूँ!",
+      "start": 3.35,
+      "end": 5.87,
+      "emotion": "happy",
+      "voiceDur": 2.659
+    },
+    {
+      "line": 3,
+      "speaker": "boy",
+      "text": "डोरेमॉन, कोई गैजेट निकालो ना!",
+      "start": 6.37,
+      "end": 8.3,
+      "emotion": "sad",
+      "voiceDur": 1.933
+    },
+    {
+      "line": 4,
+      "speaker": "doraemon",
+      "text": "ये लो... कहीं भी दरवाज़ा!",
+      "start": 8.8,
+      "end": 11.16,
+      "emotion": "excited",
+      "voiceDur": 2.351
+    },
+    {
+      "line": 5,
+      "speaker": "doraemon",
+      "text": "ये सीधा लाइब्रेरी ले जाएगा, चलो!",
+      "start": 11.66,
+      "end": 14.15,
+      "emotion": "happy",
+      "voiceDur": 2.638
+    },
+    {
+      "line": 6,
+      "speaker": "doraemon",
+      "text": "दरवाज़ा खोलो, अंदर चलो!",
+      "start": 14.65,
+      "end": 16.7,
+      "emotion": "excited",
+      "voiceDur": 2.04
+    },
+    {
+      "line": 7,
+      "speaker": "boy",
+      "text": "वाह! किताबें ही किताबें!",
+      "start": 17.2,
+      "end": 19.54,
+      "emotion": "surprised",
+      "voiceDur": 2.373
+    },
+    {
+      "line": 8,
+      "speaker": "boy",
+      "text": "अब मैं जल्दी से पढ़ लूँगा!",
+      "start": 20.04,
+      "end": 21.62,
+      "emotion": "happy",
+      "voiceDur": 1.657
+    },
+    {
+      "line": 9,
+      "speaker": "boy",
+      "text": "लेकिन... नींद आ रही है!",
+      "start": 22.12,
+      "end": 24.39,
+      "emotion": "sleepy",
+      "voiceDur": 2.281
+    },
+    {
+      "line": 10,
+      "speaker": "doraemon",
+      "text": "गैजेट मदद करेगा, पढ़ना तुम्हें ही होगा!",
+      "start": 24.89,
+      "end": 27.51,
+      "emotion": "warm",
+      "voiceDur": 2.629
+    },
+    {
+      "line": 11,
+      "speaker": "narrator",
+      "text": "मेहनत ही सबसे बड़ा गैजेट है!",
+      "start": 28.01,
+      "end": 29.93,
+      "emotion": "warm",
+      "voiceDur": 1.93
+    }
+  ]
+}

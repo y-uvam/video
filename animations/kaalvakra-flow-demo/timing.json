@@ -1,0 +1,15 @@
+{
+  "duration": 11.0,
+  "mood": "mythology-epic",
+  "lines": [
+    {
+      "line": 1,
+      "speaker": "kaalvakra",
+      "text": "अब इस दुनिया में कोई यज्ञ नहीं होगा!",
+      "start": 5.95,
+      "end": 8.75,
+      "emotion": "angry",
+      "voiceDur": 2.572
+    }
+  ]
+}

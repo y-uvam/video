@@ -1,0 +1,66 @@
+{
+  "part": 1,
+  "title": "डोरेमॉन और कहीं भी दरवाज़ा",
+  "mood": "kids-fun",
+  "seed": 20261224,
+  "title_lead": 0.18,
+  "end_pad": 0.32,
+  "min_duration": 31.75,
+  "lines": [
+    {
+      "speaker": "boy",
+      "text": "होमवर्क भूल गया! कल परीक्षा है!",
+      "pause": 0.32
+    },
+    {
+      "speaker": "doraemon",
+      "text": "घबराओ मत! मैं आ गया हूँ!",
+      "pause": 0.32
+    },
+    {
+      "speaker": "boy",
+      "text": "डोरेमॉन, कोई गैजेट निकालो ना!",
+      "pause": 0.32
+    },
+    {
+      "speaker": "doraemon",
+      "text": "ये लो... कहीं भी दरवाज़ा!",
+      "pause": 0.32
+    },
+    {
+      "speaker": "doraemon",
+      "text": "ये सीधा लाइब्रेरी ले जाएगा, चलो!",
+      "pause": 0.32
+    },
+    {
+      "speaker": "doraemon",
+      "text": "दरवाज़ा खोलो, अंदर चलो!",
+      "pause": 0.32
+    },
+    {
+      "speaker": "boy",
+      "text": "वाह! किताबें ही किताबें!",
+      "pause": 0.32
+    },
+    {
+      "speaker": "boy",
+      "text": "अब मैं जल्दी से पढ़ लूँगा!",
+      "pause": 0.32
+    },
+    {
+      "speaker": "boy",
+      "text": "लेकिन... नींद आ रही है!",
+      "pause": 0.32
+    },
+    {
+      "speaker": "doraemon",
+      "text": "गैजेट मदद करेगा, पढ़ना तुम्हें ही होगा!",
+      "pause": 0.32
+    },
+    {
+      "speaker": "narrator",
+      "text": "मेहनत ही सबसे बड़ा गैजेट है!",
+      "pause": 0.32
+    }
+  ]
+}

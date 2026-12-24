@@ -9,7 +9,7 @@
       html, body { width: 1080px; height: 1920px; overflow: hidden; background: #050308; }
       #root, .clip, #scene-canvas { display: block; width: 1080px; height: 1920px; position: absolute; inset: 0; }
     </style>
-    <script src="./common/gsap.min.js"></script>
+    <script src="../common/gsap.min.js"></script>
   </head>
   <body>
     <div id="root" data-composition-id="main" data-start="0" data-duration="44.00" data-width="1080" data-height="1920">
@@ -18,7 +18,7 @@
       </div>
     </div>
     <script type="module">
-      import { mountEpisode } from './common/render_episode.js';
+      import { mountEpisode } from '../common/render_episode.js';
       mountEpisode({
         partLabel: 'PART 5',
         title: 'The Final Battle',
@@ -26,12 +26,14 @@
         duration: 44.00,
         seamTime: 21.0,
         seed: 505,
+        hook: { text: "अंतिम युद्ध शुरू!", start: 0, end: 2.2 },
+        subtitles: [{"start": 2.4, "end": 8.257, "text": "यह असंभव है! मेरी शक्तियां कहां चली गईं?"}, {"start": 8.907, "end": 16.501, "text": "तुम्हें मिला वरदान तुम्हारी ताकत था, लेकिन तुम्हारा अहंकार तुम्हारी सबसे बड़ी कमजोरी बन गया।"}, {"start": 17.651, "end": 24.775, "text": "मैंने अपनी शक्ति पर घमंड किया... यही मेरी सबसे बड़ी भूल थी।"}, {"start": 25.475, "end": 30.933, "text": "सच्ची शक्ति दूसरों को डराने में नहीं, उनकी रक्षा करने में होती है।"}, {"start": 31.683, "end": 38.183, "text": "इस तरह रावणकेतु के आतंक का अंत हुआ और धरती पर फिर से शांति लौट आई।"}],
         shots: [
-          { src: './assets/p4_power_fading.jpg',     start: 0.0,  end: 9.0,  z0: 1.03, z1: 1.15, y0: 8,   y1: -14, fx: 'purple_aura', shake: 6 },
-          { src: './assets/p3_krishna_chakra.jpg',   start: 9.0,  end: 21.0, z0: 1.03, z1: 1.16, y0: 10,  y1: -14, fx: 'chakra_spin', shake: 5 },
-          { src: './assets/p5_victory_scene.jpg',    start: 21.0, end: 31.6, z0: 1.03, z1: 1.14, y0: 10,  y1: -12, fx: 'golden_aura' },
-          { src: './assets/p5_peace_returns.jpg',    start: 31.6, end: 38.2, z0: 1.03, z1: 1.12, y0: 6,   y1: -8,  fx: 'sparkles' },
-          { src: './assets/p3_krishna_portrait.jpg', start: 38.2, end: 44.00,z0: 1.02, z1: 1.10, y0: 4,   y1: -8,  fx: 'golden_aura' },
+          { src: '../assets/p4_power_fading.jpg',     start: 0.0,  end: 9.0,  z0: 1.03, z1: 1.15, y0: 8,   y1: -14, fx: 'purple_aura', shake: 6 },
+          { src: '../assets/p3_krishna_chakra.jpg',   start: 9.0,  end: 21.0, z0: 1.03, z1: 1.16, y0: 10,  y1: -14, fx: 'chakra_spin', shake: 5 },
+          { src: '../assets/p5_victory_scene.jpg',    start: 21.0, end: 31.6, z0: 1.03, z1: 1.14, y0: 10,  y1: -12, fx: 'golden_aura' },
+          { src: '../assets/p5_peace_returns.jpg',    start: 31.6, end: 38.2, z0: 1.03, z1: 1.12, y0: 6,   y1: -8,  fx: 'sparkles' },
+          { src: '../assets/p3_krishna_portrait.jpg', start: 38.2, end: 44.00,z0: 1.02, z1: 1.10, y0: 4,   y1: -8,  fx: 'golden_aura' },
         ],
       });
     </script>

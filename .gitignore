@@ -50,6 +50,14 @@ captions/*
 *.tsv
 audio_events.json
 
+# BUT episode assets needed to render from a fresh clone ARE committed.
+# Put generated frames/reference images in animations/<episode>/assets/.
+!animations/**/assets/*.jpg
+!animations/**/assets/*.jpeg
+!animations/**/assets/*.png
+!animations/**/assets/*.webp
+!animations/**/assets/.gitkeep
+
 # OS / editor / environment files
 .DS_Store
 ._*
@@ -58,3 +66,6 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+
+# Generated voice cache (rebuildable via scripts/build_voice.py)
+animations/**/audio-cache/

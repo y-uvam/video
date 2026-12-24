@@ -1,0 +1,10 @@
+{
+  "name": "kaalvakra-part2", "private": true, "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.10.56 preview",
+    "check": "npx --yes hyperframes@0.10.56 check",
+    "render": "npx --yes hyperframes@0.10.56 render",
+    "qc": "python3 ../../scripts/qc_episode.py episode.json",
+    "build": "cd ../.. && ./scripts/make_episode.sh kaalvakra-part2"
+  }
+}

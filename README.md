@@ -1,5 +1,16 @@
 # Video Engine
 
+> **Making cartoon episodes? Start here:** `AGENTS.md` (master rules),
+> `CARTOON_PIPELINE.md` (3 routes: video model / image keyframes / code rigs,
+> plus the paste-ready Antigravity prompt), and
+> `skills/cartoon-episode/SKILL.md` (step-by-step skill + prompt templates).
+> New episode in two commands:
+> `./scripts/new_episode.sh <name> [kids|mythology|dark-reel]` then edit
+> `episode.json`, then `./scripts/make_episode.sh <name>` — QC gate → Hindi
+> voice → render 1080×1920 + 720×1280 → contact sheet → verify → publish copy.
+> QC rejects slideshows and enforces shot variety, transitions, expression
+> match and loudness, so every episode ships at the same quality bar.
+
 Local, open-source video production stack set up with:
 
 - **HyperFrames** (`node_modules/.bin/hyperframes`) — HTML/CSS/GSAP animations → MP4/WebM

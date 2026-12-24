@@ -1,0 +1,979 @@
+{
+  "id": "kaalvakra-flow-demo",
+  "title": "कालवक्र — यज्ञ रोक दिए! (frame-by-frame proof, smooth v2)",
+  "part": 2,
+  "partLabel": "KAALVAKRA • PART 2 • FLOW DEMO",
+  "route": "rig-frame-by-frame",
+  "profile": "mythology",
+  "width": 1080,
+  "height": 1920,
+  "duration": 11.0,
+  "fps": 30,
+  "seed": 20261224,
+  "hook": {
+    "start": 0,
+    "end": 2.2,
+    "text": "कालवक्र आ गया!"
+  },
+  "cliffhanger": "यज्ञ रुक गए... अब ऋषि कहाँ जाएँगे?",
+  "followHook": "Part 3 के लिए follow करो!",
+  "endCard": {
+    "start": 9.85,
+    "text": "यज्ञ रुक गए! अब क्या होगा?"
+  },
+  "characters": {
+    "kaalvakra": {
+      "accent": "#b68436",
+      "armour": true,
+      "cloth": "#3a0d12",
+      "eyeColor": "#ff1e1e",
+      "glowEyes": true,
+      "hair": "#141016",
+      "longHair": true,
+      "name": "कालवक्र",
+      "outfit": "#701318",
+      "skin": "#5b3320",
+      "tilak": true,
+      "muscular": true,
+      "pointedEars": true,
+      "hairStrands": 7,
+      "tilakColor": "#c1271e"
+    },
+    "rishi": {
+      "accent": "#8a5f3a",
+      "beard": true,
+      "beardColor": "#e8e2d4",
+      "cloth": "#d9b84a",
+      "eyeColor": "#2a1608",
+      "hair": "#e8e2d4",
+      "name": "ऋषि",
+      "outfit": "#c96a2e",
+      "skin": "#c98a5a",
+      "tilak": true,
+      "sash": "#e8e2d4",
+      "sashTail": 0.45
+    },
+    "rishi2": {
+      "accent": "#8a5f3a",
+      "beard": true,
+      "beardColor": "#e8e2d4",
+      "cloth": "#d9b84a",
+      "eyeColor": "#2a1608",
+      "hair": "#e8e2d4",
+      "name": "ऋषि २",
+      "outfit": "#a85a28",
+      "skin": "#b87a4e",
+      "tilak": true,
+      "sash": "#e8e2d4",
+      "sashTail": 0.45
+    }
+  },
+  "shots": [
+    {
+      "id": "s01-walk-in",
+      "start": 0,
+      "end": 3.2,
+      "background": "ashram",
+      "transition": "fade",
+      "camera": {
+        "zoom0": 1.02,
+        "zoom1": 1.08,
+        "panX": -26
+      },
+      "fx": [
+        "embers",
+        "dust"
+      ],
+      "sfx": [
+        "drums",
+        "fire"
+      ],
+      "actionBeats": [
+        "Kaalvakra walks in from left, full walk cycle",
+        "sages bow at the Yagya fire, unaware"
+      ],
+      "props": [
+        {
+          "type": "yagya",
+          "x": 0.71,
+          "ground": 0.885,
+          "scale": 0.34,
+          "fire": {
+            "flareAt": 5.95,
+            "dieAt": 6.85
+          }
+        }
+      ],
+      "characters": [
+        {
+          "id": "kaalvakra",
+          "x0": -0.18,
+          "x1": 0.34,
+          "ground0": 0.885,
+          "ground1": 0.885,
+          "scale": 0.52,
+          "facing": 1,
+          "expression": "angry",
+          "action": "walk",
+          "cycle": {
+            "name": "walk",
+            "speed": 1.15
+          },
+          "keys": [
+            {
+              "t": 0,
+              "pose": "idle"
+            },
+            {
+              "t": 1.5,
+              "pose": {
+                "head": -0.1,
+                "lean": 0.13,
+                "armL": [
+                  0.2,
+                  0.4
+                ],
+                "armR": [
+                  -0.2,
+                  0.4
+                ]
+              },
+              "ease": "inOut"
+            },
+            {
+              "t": 2.4,
+              "pose": {
+                "head": 0.04,
+                "lean": 0.1
+              },
+              "ease": "inOut"
+            },
+            {
+              "t": 3.2,
+              "pose": "idle",
+              "ease": "inOut"
+            }
+          ]
+        },
+        {
+          "id": "rishi",
+          "x0": 0.55,
+          "x1": 0.55,
+          "ground0": 0.875,
+          "scale": 0.38,
+          "facing": 1,
+          "expression": "happy",
+          "cycle": {
+            "name": "bow",
+            "speed": 0.9
+          },
+          "keys": [
+            {
+              "t": 0,
+              "pose": "pray"
+            },
+            {
+              "t": 3.2,
+              "pose": "pray"
+            }
+          ]
+        },
+        {
+          "id": "rishi2",
+          "x0": 0.87,
+          "x1": 0.87,
+          "ground0": 0.885,
+          "scale": 0.38,
+          "facing": -1,
+          "expression": "happy",
+          "cycle": {
+            "name": "bow",
+            "speed": 0.8,
+            "phase": 1.4
+          },
+          "keys": [
+            {
+              "t": 0,
+              "pose": "pray"
+            },
+            {
+              "t": 3.2,
+              "pose": "pray"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s02-raise-arm",
+      "start": 3.2,
+      "end": 5.8,
+      "background": "ashram",
+      "transition": "whip",
+      "camera": {
+        "zoom0": 1.06,
+        "zoom1": 1.14,
+        "panX": 18,
+        "shakeAt": {
+          "t": 5.55,
+          "amp": 13,
+          "dur": 0.4
+        }
+      },
+      "fx": [
+        "embers",
+        "dust"
+      ],
+      "sfx": [
+        "whoosh",
+        "thunder"
+      ],
+      "actionBeats": [
+        "Kaalvakra stops, crouch anticipation",
+        "arm raises, thunder, sages look up scared"
+      ],
+      "props": [
+        {
+          "type": "yagya",
+          "x": 0.71,
+          "ground": 0.885,
+          "scale": 0.34,
+          "fire": {
+            "flareAt": 5.95,
+            "dieAt": 6.85
+          }
+        }
+      ],
+      "characters": [
+        {
+          "id": "kaalvakra",
+          "x0": 0.34,
+          "x1": 0.38,
+          "ground0": 0.885,
+          "scale": 0.52,
+          "facing": 1,
+          "expression": "angry",
+          "keys": [
+            {
+              "t": 0,
+              "pose": "walkContactR"
+            },
+            {
+              "t": 0.28,
+              "pose": "idle",
+              "ease": "out"
+            },
+            {
+              "t": 0.55,
+              "pose": {
+                "armL": [
+                  0.45,
+                  0.7
+                ],
+                "armR": [
+                  -0.45,
+                  0.7
+                ],
+                "legL": [
+                  0.35,
+                  0.55
+                ],
+                "legR": [
+                  -0.32,
+                  0.55
+                ],
+                "lean": 0.2,
+                "head": 0.06,
+                "rootY": 0.05,
+                "squashY": 0.96
+              },
+              "ease": "inOut"
+            },
+            {
+              "t": 0.85,
+              "pose": "crouch",
+              "ease": "inOut"
+            },
+            {
+              "t": 1.3,
+              "pose": {
+                "armL": [
+                  0.1,
+                  0.6
+                ],
+                "armR": [
+                  1.55,
+                  0.7
+                ],
+                "legL": [
+                  0.28,
+                  0.3
+                ],
+                "legR": [
+                  -0.3,
+                  0.32
+                ],
+                "lean": 0.02,
+                "head": -0.08,
+                "rootY": 0.02,
+                "squashY": 0.99
+              },
+              "ease": "anticipate"
+            },
+            {
+              "t": 1.72,
+              "pose": "raiseArm",
+              "ease": "outBack"
+            },
+            {
+              "t": 2.08,
+              "pose": "threaten",
+              "ease": "inOut"
+            },
+            {
+              "t": 2.38,
+              "pose": {
+                "armL": [
+                  -0.8,
+                  0.72
+                ],
+                "armR": [
+                  2.3,
+                  0.28
+                ],
+                "legL": [
+                  0.31,
+                  0.2
+                ],
+                "legR": [
+                  -0.35,
+                  0.22
+                ],
+                "lean": 0.17,
+                "head": 0.03,
+                "rootY": 0.02,
+                "squashY": 0.99
+              },
+              "ease": "inOut"
+            },
+            {
+              "t": 2.6,
+              "pose": {
+                "armL": [
+                  -0.85,
+                  0.7
+                ],
+                "armR": [
+                  2.35,
+                  0.25
+                ],
+                "legL": [
+                  0.32,
+                  0.2
+                ],
+                "legR": [
+                  -0.36,
+                  0.22
+                ],
+                "lean": 0.18,
+                "head": 0.02,
+                "rootY": 0.018,
+                "squashY": 0.99
+              },
+              "ease": "inOut"
+            }
+          ]
+        },
+        {
+          "id": "rishi",
+          "x0": 0.6,
+          "x1": 0.58,
+          "ground0": 0.875,
+          "scale": 0.38,
+          "facing": -1,
+          "expression": "surprised",
+          "keys": [
+            {
+              "t": 0,
+              "pose": "pray"
+            },
+            {
+              "t": 0.45,
+              "pose": {
+                "armL": [
+                  0.55,
+                  1.6
+                ],
+                "armR": [
+                  -0.55,
+                  -1.6
+                ],
+                "legL": [
+                  0.08,
+                  0.12
+                ],
+                "legR": [
+                  -0.08,
+                  0.12
+                ],
+                "lean": 0.34,
+                "head": 0.26,
+                "rootY": 0.035,
+                "squashY": 0.975
+              },
+              "ease": "inOut"
+            },
+            {
+              "t": 0.85,
+              "pose": "pray",
+              "ease": "inOut"
+            },
+            {
+              "t": 1.3,
+              "pose": {
+                "armL": [
+                  -0.9,
+                  -0.1
+                ],
+                "armR": [
+                  1.0,
+                  0.35
+                ],
+                "legL": [
+                  0.05,
+                  0.2
+                ],
+                "legR": [
+                  -0.05,
+                  0.2
+                ],
+                "lean": -0.14,
+                "head": -0.1,
+                "rootY": 0.03,
+                "squashY": 1.01
+              },
+              "ease": "anticipate"
+            },
+            {
+              "t": 1.75,
+              "pose": "recoil",
+              "ease": "outBack"
+            },
+            {
+              "t": 2.2,
+              "pose": "scared",
+              "ease": "inOut"
+            },
+            {
+              "t": 2.6,
+              "pose": "crouch",
+              "ease": "inOut"
+            }
+          ]
+        },
+        {
+          "id": "rishi2",
+          "x0": 0.88,
+          "x1": 0.9,
+          "ground0": 0.885,
+          "scale": 0.38,
+          "facing": -1,
+          "expression": "surprised",
+          "keys": [
+            {
+              "t": 0,
+              "pose": "pray"
+            },
+            {
+              "t": 0.6,
+              "pose": {
+                "armL": [
+                  0.55,
+                  1.6
+                ],
+                "armR": [
+                  -0.55,
+                  -1.6
+                ],
+                "legL": [
+                  0.08,
+                  0.12
+                ],
+                "legR": [
+                  -0.08,
+                  0.12
+                ],
+                "lean": 0.34,
+                "head": 0.26,
+                "rootY": 0.035,
+                "squashY": 0.975
+              },
+              "ease": "inOut"
+            },
+            {
+              "t": 1.0,
+              "pose": "pray",
+              "ease": "inOut"
+            },
+            {
+              "t": 1.45,
+              "pose": {
+                "armL": [
+                  -0.9,
+                  -0.1
+                ],
+                "armR": [
+                  1.0,
+                  0.35
+                ],
+                "legL": [
+                  0.05,
+                  0.2
+                ],
+                "legR": [
+                  -0.05,
+                  0.2
+                ],
+                "lean": -0.14,
+                "head": -0.1,
+                "rootY": 0.03,
+                "squashY": 1.01
+              },
+              "ease": "anticipate"
+            },
+            {
+              "t": 1.9,
+              "pose": "recoil",
+              "ease": "outBack"
+            },
+            {
+              "t": 2.2750000000000004,
+              "pose": "scared",
+              "ease": "inOut"
+            },
+            {
+              "t": 2.6,
+              "pose": "crouch",
+              "ease": "inOut"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s03-roar-line",
+      "start": 5.8,
+      "end": 9.0,
+      "background": "ashram",
+      "transition": "pop",
+      "framing": "reaction",
+      "camera": {
+        "zoom0": 1.14,
+        "zoom1": 1.24,
+        "panX": 30,
+        "shakeAt": {
+          "t": 5.95,
+          "amp": 18,
+          "dur": 0.45
+        }
+      },
+      "fx": [
+        "embers",
+        "smoke",
+        "impact"
+      ],
+      "sfx": [
+        "thunder",
+        "fire"
+      ],
+      "actionBeats": [
+        "Yagya fire flares then dies",
+        "Kaalvakra roars his line with lip-sync",
+        "sages recoil and run"
+      ],
+      "dialogue": {
+        "speaker": "kaalvakra",
+        "text": "अब इस दुनिया में कोई यज्ञ नहीं होगा!",
+        "start": 5.95,
+        "end": 8.75,
+        "emotion": "angry",
+        "intensity": 1.35
+      },
+      "props": [
+        {
+          "type": "yagya",
+          "x": 0.71,
+          "ground": 0.885,
+          "scale": 0.34,
+          "fire": {
+            "flareAt": 5.95,
+            "dieAt": 6.85
+          }
+        }
+      ],
+      "characters": [
+        {
+          "id": "kaalvakra",
+          "x0": 0.38,
+          "x1": 0.41,
+          "ground0": 0.885,
+          "scale": 0.54,
+          "facing": 1,
+          "expression": "angry",
+          "speaking": true,
+          "emotion": "anger",
+          "keys": [
+            {
+              "t": 0,
+              "pose": "threaten"
+            },
+            {
+              "t": 0.4,
+              "pose": "roar",
+              "ease": "anticipate"
+            },
+            {
+              "t": 0.78,
+              "pose": {
+                "armL": [
+                  -0.7,
+                  0.6
+                ],
+                "armR": [
+                  1.45,
+                  0.2
+                ],
+                "lean": 0.24,
+                "head": -0.08,
+                "rootY": 0.025,
+                "squashY": 0.98,
+                "legL": [
+                  0.36,
+                  0.26
+                ],
+                "legR": [
+                  -0.4,
+                  0.28
+                ]
+              },
+              "ease": "inOut"
+            },
+            {
+              "t": 1.12,
+              "pose": "point",
+              "ease": "outBack"
+            },
+            {
+              "t": 1.5,
+              "pose": {
+                "armL": [
+                  -1.0,
+                  0.5
+                ],
+                "armR": [
+                  1.3,
+                  0.4
+                ],
+                "lean": 0.22,
+                "head": -0.14,
+                "rootY": 0.03,
+                "squashY": 0.975,
+                "legL": [
+                  0.36,
+                  0.26
+                ],
+                "legR": [
+                  -0.4,
+                  0.28
+                ]
+              },
+              "ease": "inOut"
+            },
+            {
+              "t": 1.88,
+              "pose": "roar",
+              "ease": "inOut"
+            },
+            {
+              "t": 2.28,
+              "pose": "threaten",
+              "ease": "outBack"
+            },
+            {
+              "t": 2.66,
+              "pose": "point",
+              "ease": "inOut"
+            },
+            {
+              "t": 3.2,
+              "pose": "roar",
+              "ease": "inOut"
+            }
+          ]
+        },
+        {
+          "id": "rishi",
+          "x0": 0.54,
+          "x1": 1.24,
+          "ground0": 0.875,
+          "ground1": 0.885,
+          "scale": 0.38,
+          "facing": 1,
+          "expression": "surprised",
+          "action": "run",
+          "cycle": {
+            "name": "run",
+            "speed": 1.2
+          },
+          "keys": [
+            {
+              "t": 0,
+              "pose": "crouch"
+            },
+            {
+              "t": 0.4,
+              "pose": "recoil",
+              "ease": "anticipate"
+            },
+            {
+              "t": 0.8,
+              "pose": "scared",
+              "ease": "inOut"
+            },
+            {
+              "t": 1.45,
+              "pose": {
+                "armL": [
+                  -0.7,
+                  -0.2
+                ],
+                "armR": [
+                  0.8,
+                  0.4
+                ],
+                "legL": [
+                  0.1,
+                  0.3
+                ],
+                "legR": [
+                  -0.1,
+                  0.3
+                ],
+                "lean": 0.05,
+                "head": -0.05,
+                "rootY": 0.02,
+                "squashY": 0.99
+              },
+              "ease": "inOut"
+            },
+            {
+              "t": 2.0,
+              "pose": "idle",
+              "ease": "inOut"
+            },
+            {
+              "t": 3.2,
+              "pose": "idle"
+            }
+          ]
+        },
+        {
+          "id": "rishi2",
+          "x0": 0.86,
+          "x1": 1.52,
+          "ground0": 0.885,
+          "scale": 0.38,
+          "facing": 1,
+          "expression": "surprised",
+          "action": "run",
+          "cycle": {
+            "name": "run",
+            "speed": 1.3,
+            "phase": 2.0
+          },
+          "keys": [
+            {
+              "t": 0,
+              "pose": "crouch"
+            },
+            {
+              "t": 0.52,
+              "pose": "recoil",
+              "ease": "anticipate"
+            },
+            {
+              "t": 0.95,
+              "pose": "scared",
+              "ease": "inOut"
+            },
+            {
+              "t": 1.6,
+              "pose": {
+                "armL": [
+                  -0.7,
+                  -0.2
+                ],
+                "armR": [
+                  0.8,
+                  0.4
+                ],
+                "legL": [
+                  0.1,
+                  0.3
+                ],
+                "legR": [
+                  -0.1,
+                  0.3
+                ],
+                "lean": 0.05,
+                "head": -0.05,
+                "rootY": 0.02,
+                "squashY": 0.99
+              },
+              "ease": "inOut"
+            },
+            {
+              "t": 2.15,
+              "pose": "idle",
+              "ease": "inOut"
+            },
+            {
+              "t": 3.2,
+              "pose": "idle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s04-impact-end",
+      "start": 9.0,
+      "end": 11.0,
+      "background": "ashram",
+      "transition": "cut",
+      "camera": {
+        "zoom0": 1.24,
+        "zoom1": 1.3,
+        "panX": 34,
+        "shakeAt": {
+          "t": 9.05,
+          "amp": 20,
+          "dur": 0.4
+        }
+      },
+      "fx": [
+        "smoke",
+        "embers",
+        "impact"
+      ],
+      "sfx": [
+        "drum",
+        "thunder"
+      ],
+      "actionBeats": [
+        "impact pose, brief freeze",
+        "hook end card over smoking Yagya"
+      ],
+      "freeze": {
+        "start": 9.7,
+        "end": 9.95
+      },
+      "props": [
+        {
+          "type": "yagya",
+          "x": 0.71,
+          "ground": 0.885,
+          "scale": 0.34,
+          "fire": {
+            "flareAt": 5.95,
+            "dieAt": 6.85
+          }
+        }
+      ],
+      "characters": [
+        {
+          "id": "kaalvakra",
+          "x0": 0.41,
+          "x1": 0.42,
+          "ground0": 0.885,
+          "scale": 0.54,
+          "facing": 1,
+          "expression": "angry",
+          "keys": [
+            {
+              "t": 0,
+              "pose": "roar"
+            },
+            {
+              "t": 0.28,
+              "pose": "punchHit",
+              "ease": "anticipate"
+            },
+            {
+              "t": 0.58,
+              "pose": "point",
+              "ease": "outBack"
+            },
+            {
+              "t": 0.95,
+              "pose": "point",
+              "ease": "hold"
+            },
+            {
+              "t": 1.3,
+              "pose": {
+                "armL": [
+                  -0.55,
+                  0.65
+                ],
+                "armR": [
+                  1.9,
+                  0.3
+                ],
+                "lean": 0.2,
+                "head": 0.0,
+                "rootY": 0.02,
+                "squashY": 0.99
+              },
+              "ease": "inOut"
+            },
+            {
+              "t": 1.68,
+              "pose": "threaten",
+              "ease": "inOut"
+            },
+            {
+              "t": 2.0,
+              "pose": "roar",
+              "ease": "inOut"
+            }
+          ]
+        },
+        {
+          "id": "rishi",
+          "x0": 1.05,
+          "x1": 1.42,
+          "ground0": 0.885,
+          "scale": 0.38,
+          "facing": 1,
+          "expression": "surprised",
+          "action": "run",
+          "cycle": {
+            "name": "run",
+            "speed": 1.2
+          },
+          "keys": [
+            {
+              "t": 0,
+              "pose": "idle"
+            },
+            {
+              "t": 2.0,
+              "pose": "idle"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1446 @@
+{
+  "id": "kaalvakra-part2",
+  "title": "कालवक्र का आतंक",
+  "part": 2,
+  "partLabel": "PART 2",
+  "profile": "mythology",
+  "route": "B",
+  "width": 1080,
+  "height": 1920,
+  "duration": 86.2,
+  "seed": 20261224,
+  "hook": {
+    "start": 0,
+    "end": 2.2,
+    "text": "कालवक्र ने यज्ञ रोक दिए!"
+  },
+  "cliffhanger": "क्या कृष्ण कालवक्र का रहस्य जान पाएंगे?",
+  "followHook": "Follow करो — Part 3 जल्द!",
+  "endCard": {
+    "start": 84.4,
+    "text": "आगे क्या हुआ? PART 3 जल्द!"
+  },
+  "characters": {
+    "kaalvakra": {
+      "name": "कालवक्र",
+      "skin": "#5b3320",
+      "outfit": "#701318",
+      "cloth": "#4f0f14",
+      "hair": "#141016",
+      "accent": "#b68436",
+      "eyeColor": "#ff1e1e",
+      "armour": true,
+      "longHair": true,
+      "glowEyes": true,
+      "tilak": true
+    },
+    "krishna": {
+      "name": "कृष्ण",
+      "skin": "#5b7fb8",
+      "outfit": "#c9a13b",
+      "cloth": "#d9b84a",
+      "hair": "#141016",
+      "accent": "#e5b95c",
+      "eyeColor": "#1c110a",
+      "crown": true,
+      "peacock": true,
+      "tilak": true
+    },
+    "rishi": {
+      "name": "वरिष्ठ ऋषि",
+      "skin": "#c98a5a",
+      "outfit": "#c9a13b",
+      "cloth": "#d9b84a",
+      "hair": "#e8e2d4",
+      "accent": "#8a5f3a",
+      "eyeColor": "#2a1608",
+      "beard": true,
+      "beardColor": "#e8e2d4",
+      "tilak": true
+    }
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0,
+      "end": 2.4,
+      "image": "assets/01-hook-roar.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "closeup",
+      "transition": "pop",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.09,
+        "panX": -14,
+        "panY": -8,
+        "shake": 5
+      },
+      "fx": [
+        "embers",
+        "impact"
+      ],
+      "sfx": [
+        "drums",
+        "thunder"
+      ],
+      "actionBeats": [
+        "roars at camera",
+        "fist raised, army behind"
+      ],
+      "characters": [
+        {
+          "id": "kaalvakra",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "attack",
+          "expression": "angry",
+          "action": "bounce",
+          "speaking": false
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "start": 2.4,
+      "end": 5.0,
+      "image": "assets/02-army-march.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "wide",
+      "transition": "whip",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": 14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "particles"
+      ],
+      "sfx": [
+        "drums"
+      ],
+      "actionBeats": [
+        "army marches",
+        "banners and dust"
+      ],
+      "characters": [
+        {
+          "id": "kaalvakra",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "point",
+          "expression": "angry",
+          "action": "walk",
+          "speaking": false
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "start": 5.0,
+      "end": 7.6,
+      "image": "assets/03-kingdom-attack.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "wide",
+      "transition": "whip",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": -14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "fire",
+        "smoke",
+        "embers"
+      ],
+      "sfx": [
+        "fire",
+        "drum"
+      ],
+      "actionBeats": [
+        "strides through broken gate",
+        "flames and fleeing people"
+      ],
+      "characters": [
+        {
+          "id": "kaalvakra",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "attack",
+          "expression": "angry",
+          "action": "walk",
+          "speaking": false
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "start": 7.6,
+      "end": 10.2,
+      "image": "assets/04-yagya-peaceful.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "wide",
+      "transition": "fade",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": 14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "sparkles"
+      ],
+      "sfx": [],
+      "actionBeats": [
+        "rishis chant at yagya",
+        "offerings into fire"
+      ],
+      "characters": [
+        {
+          "id": "rishi",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "pray",
+          "expression": "neutral",
+          "action": "bounce",
+          "speaking": false
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "start": 10.2,
+      "end": 12.8,
+      "image": "assets/05-arrives-forest.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "medium",
+      "transition": "pop",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": -14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "smoke"
+      ],
+      "sfx": [
+        "whoosh",
+        "drum"
+      ],
+      "actionBeats": [
+        "kaalvakra enters clearing",
+        "rishis look up in fear"
+      ],
+      "characters": [
+        {
+          "id": "kaalvakra",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "attack",
+          "expression": "angry",
+          "action": "walk",
+          "speaking": false
+        },
+        {
+          "id": "rishi",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "scared",
+          "expression": "surprised",
+          "action": "bounce",
+          "speaking": false
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "start": 12.8,
+      "end": 15.2,
+      "image": "assets/06-smash-yagya.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "medium",
+      "transition": "pop",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": 14,
+        "panY": -8,
+        "shake": 5
+      },
+      "fx": [
+        "impact",
+        "fire",
+        "embers"
+      ],
+      "sfx": [
+        "drum",
+        "fire"
+      ],
+      "actionBeats": [
+        "smashes yagya altar",
+        "sparks burst, rishis recoil"
+      ],
+      "characters": [
+        {
+          "id": "kaalvakra",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "attack",
+          "expression": "angry",
+          "action": "bounce",
+          "speaking": false
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "start": 15.2,
+      "end": 17.6,
+      "image": "assets/07-throw-offerings.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "medium",
+      "transition": "whip",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": -14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "smoke",
+        "embers"
+      ],
+      "sfx": [
+        "whoosh"
+      ],
+      "actionBeats": [
+        "throws puja vessels",
+        "sages flee"
+      ],
+      "characters": [
+        {
+          "id": "kaalvakra",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "attack",
+          "expression": "angry",
+          "action": "bounce",
+          "speaking": false
+        },
+        {
+          "id": "rishi",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "scared",
+          "expression": "sad",
+          "action": "run",
+          "speaking": false
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "start": 17.6,
+      "end": 20.6,
+      "image": "assets/08-line-yagya.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "closeup",
+      "transition": "cut",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.09,
+        "panX": 14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "embers",
+        "smoke"
+      ],
+      "sfx": [
+        "thunder"
+      ],
+      "actionBeats": [
+        "declares pointing",
+        "burning ashram behind"
+      ],
+      "characters": [
+        {
+          "id": "kaalvakra",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "point",
+          "expression": "angry",
+          "action": "bounce",
+          "speaking": true
+        }
+      ],
+      "dialogue": {
+        "speaker": "kaalvakra",
+        "text": "अब इस दुनिया में कोई यज्ञ नहीं होगा!",
+        "start": 17.85,
+        "end": 20.25,
+        "emotion": "angry",
+        "intensity": 1.2
+      }
+    },
+    {
+      "id": "s09",
+      "start": 20.6,
+      "end": 23.2,
+      "image": "assets/09-line-puja.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "closeup",
+      "transition": "cut",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.09,
+        "panX": -14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "smoke"
+      ],
+      "sfx": [
+        "drum"
+      ],
+      "actionBeats": [
+        "forbidding arm sweep",
+        "soldiers behind"
+      ],
+      "characters": [
+        {
+          "id": "kaalvakra",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "attack",
+          "expression": "angry",
+          "action": "bounce",
+          "speaking": true
+        }
+      ],
+      "dialogue": {
+        "speaker": "kaalvakra",
+        "text": "कोई भगवान की पूजा नहीं करेगा!",
+        "start": 20.85,
+        "end": 22.85,
+        "emotion": "angry",
+        "intensity": 1.2
+      }
+    },
+    {
+      "id": "s10",
+      "start": 23.2,
+      "end": 26.2,
+      "image": "assets/10-line-naam.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "medium",
+      "transition": "pop",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": 14,
+        "panY": -8,
+        "shake": 5
+      },
+      "fx": [
+        "impact",
+        "embers"
+      ],
+      "sfx": [
+        "thunder",
+        "drums"
+      ],
+      "actionBeats": [
+        "arms raised triumphantly",
+        "army cheers, lightning"
+      ],
+      "characters": [
+        {
+          "id": "kaalvakra",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "raise",
+          "expression": "angry",
+          "action": "bounce",
+          "speaking": true
+        }
+      ],
+      "dialogue": {
+        "speaker": "kaalvakra",
+        "text": "इस संसार में सिर्फ मेरा नाम लिया जाएगा!",
+        "start": 23.45,
+        "end": 25.85,
+        "emotion": "angry",
+        "intensity": 1.2
+      }
+    },
+    {
+      "id": "s11",
+      "start": 26.2,
+      "end": 28.8,
+      "image": "assets/11-destroyed-ashram.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "wide",
+      "transition": "fade",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": -14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "smoke"
+      ],
+      "sfx": [
+        "fire"
+      ],
+      "actionBeats": [
+        "sages flee destroyed ashram",
+        "smoke over huts"
+      ],
+      "characters": [
+        {
+          "id": "rishi",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "scared",
+          "expression": "sad",
+          "action": "run",
+          "speaking": false
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "start": 28.8,
+      "end": 32.2,
+      "image": "assets/12-rishi-decision.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "medium",
+      "transition": "fade",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": 14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "sparkles"
+      ],
+      "sfx": [],
+      "actionBeats": [
+        "senior rishi addresses sages",
+        "dawn light breaks"
+      ],
+      "characters": [
+        {
+          "id": "rishi",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "point",
+          "expression": "sad",
+          "action": "walk",
+          "speaking": true
+        }
+      ],
+      "dialogue": {
+        "speaker": "rishi",
+        "text": "अब हमें भगवान श्री कृष्ण के पास द्वारका जाना होगा।",
+        "start": 29.05,
+        "end": 31.85,
+        "emotion": "sad",
+        "intensity": 1.0
+      }
+    },
+    {
+      "id": "s13",
+      "start": 32.2,
+      "end": 35.6,
+      "image": "assets/13-rishi-hope.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "closeup",
+      "transition": "cut",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.09,
+        "panX": -14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "glow"
+      ],
+      "sfx": [],
+      "actionBeats": [
+        "folded hands hopeful",
+        "sages listen"
+      ],
+      "characters": [
+        {
+          "id": "rishi",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "pray",
+          "expression": "sad",
+          "action": "bounce",
+          "speaking": true
+        }
+      ],
+      "dialogue": {
+        "speaker": "rishi",
+        "text": "केवल वही हमें इस असुर के आतंक से बचा सकते हैं।",
+        "start": 32.45,
+        "end": 35.25,
+        "emotion": "sad",
+        "intensity": 1.0
+      }
+    },
+    {
+      "id": "s14",
+      "start": 35.6,
+      "end": 38.2,
+      "image": "assets/14-journey-forest.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "wide",
+      "transition": "whip",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": 14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "particles"
+      ],
+      "sfx": [],
+      "actionBeats": [
+        "sages walk forest path",
+        "mist and tall trees"
+      ],
+      "characters": [
+        {
+          "id": "rishi",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "point",
+          "expression": "neutral",
+          "action": "walk",
+          "speaking": false
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "start": 38.2,
+      "end": 40.8,
+      "image": "assets/15-journey-river.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "wide",
+      "transition": "fade",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": -14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "sparkles"
+      ],
+      "sfx": [],
+      "actionBeats": [
+        "cross river toward mountains",
+        "golden sunlight"
+      ],
+      "characters": [
+        {
+          "id": "rishi",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "hold",
+          "expression": "neutral",
+          "action": "walk",
+          "speaking": false
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "start": 40.8,
+      "end": 43.4,
+      "image": "assets/16-dwarka-gates.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "wide",
+      "transition": "fade",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": 14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "divine",
+        "sparkles"
+      ],
+      "sfx": [
+        "conch",
+        "bell"
+      ],
+      "actionBeats": [
+        "arrive at golden gates",
+        "look up in awe"
+      ],
+      "characters": [
+        {
+          "id": "rishi",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "pray",
+          "expression": "surprised",
+          "action": "walk",
+          "speaking": false
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "start": 43.4,
+      "end": 46.0,
+      "image": "assets/17-palace-entry.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "medium",
+      "transition": "whip",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": -14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "divine"
+      ],
+      "sfx": [],
+      "actionBeats": [
+        "enter palace hall",
+        "pillars and light rays"
+      ],
+      "characters": [
+        {
+          "id": "rishi",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "pray",
+          "expression": "neutral",
+          "action": "walk",
+          "speaking": false
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "start": 46.0,
+      "end": 48.6,
+      "image": "assets/18-bow-krishna.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "wide",
+      "transition": "fade",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": 14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "divine",
+        "glow"
+      ],
+      "sfx": [
+        "bell"
+      ],
+      "actionBeats": [
+        "sages bow before throne",
+        "krishna calm glow"
+      ],
+      "characters": [
+        {
+          "id": "krishna",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "idle",
+          "expression": "neutral",
+          "action": "bounce",
+          "speaking": false
+        },
+        {
+          "id": "rishi",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "pray",
+          "expression": "sad",
+          "action": "crouch",
+          "speaking": false
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "start": 48.6,
+      "end": 52.0,
+      "image": "assets/19-krishna-question.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "closeup",
+      "transition": "cut",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.09,
+        "panX": -14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "glow"
+      ],
+      "sfx": [],
+      "actionBeats": [
+        "krishna asks kindly",
+        "hand raised gently"
+      ],
+      "characters": [
+        {
+          "id": "krishna",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "point",
+          "expression": "neutral",
+          "action": "bounce",
+          "speaking": true
+        }
+      ],
+      "dialogue": {
+        "speaker": "krishna",
+        "text": "हे ऋषियों! आप सभी इतने परेशान क्यों हैं?",
+        "start": 48.85,
+        "end": 51.65,
+        "emotion": "warm",
+        "intensity": 1.0
+      }
+    },
+    {
+      "id": "s20",
+      "start": 52.0,
+      "end": 54.2,
+      "image": "assets/20-sages-reaction.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "reaction",
+      "transition": "cut",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": 14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [],
+      "sfx": [],
+      "actionBeats": [
+        "sages look up sadly",
+        "krishna voice continues"
+      ],
+      "characters": [
+        {
+          "id": "rishi",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "pray",
+          "expression": "sad",
+          "action": "bounce",
+          "speaking": false
+        },
+        {
+          "id": "krishna",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "idle",
+          "expression": "neutral",
+          "action": "bounce",
+          "speaking": true
+        }
+      ],
+      "reactionShot": true,
+      "dialogue": {
+        "speaker": "krishna",
+        "text": "मुझे बताइए, क्या हुआ है?",
+        "start": 52.25,
+        "end": 53.85,
+        "emotion": "warm",
+        "intensity": 1.0
+      }
+    },
+    {
+      "id": "s21",
+      "start": 54.2,
+      "end": 57.9,
+      "image": "assets/21-plea-terror.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "closeup",
+      "transition": "cut",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.09,
+        "panX": -14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [],
+      "sfx": [],
+      "actionBeats": [
+        "pleads folded hands",
+        "sages behind"
+      ],
+      "characters": [
+        {
+          "id": "rishi",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "pray",
+          "expression": "sad",
+          "action": "bounce",
+          "speaking": true
+        }
+      ],
+      "dialogue": {
+        "speaker": "rishi",
+        "text": "हे प्रभु! कालवक्र नाम के एक असुर ने",
+        "start": 54.45,
+        "end": 57.6,
+        "emotion": "sad",
+        "intensity": 1.0
+      }
+    },
+    {
+      "id": "s22",
+      "start": 57.9,
+      "end": 63.4,
+      "image": "assets/22-plea-yagya.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "medium",
+      "transition": "cut",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": 14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [],
+      "sfx": [],
+      "actionBeats": [
+        "explains sadly",
+        "sage wipes tears"
+      ],
+      "characters": [
+        {
+          "id": "rishi",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "point",
+          "expression": "sad",
+          "action": "bounce",
+          "speaking": true
+        }
+      ],
+      "dialogue": {
+        "speaker": "rishi",
+        "text": "पूरी दुनिया में आतंक मचा रखा है। वह हमें यज्ञ नहीं करने देता।",
+        "start": 58.15,
+        "end": 63.1,
+        "emotion": "sad",
+        "intensity": 1.0
+      }
+    },
+    {
+      "id": "s23",
+      "start": 63.4,
+      "end": 66.5,
+      "image": "assets/23-krishna-listens.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "reaction",
+      "transition": "cut",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": -14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "glow"
+      ],
+      "sfx": [],
+      "actionBeats": [
+        "krishna listens intently",
+        "rishi continues off-frame focus"
+      ],
+      "characters": [
+        {
+          "id": "krishna",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "idle",
+          "expression": "neutral",
+          "action": "bounce",
+          "speaking": false
+        },
+        {
+          "id": "rishi",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "pray",
+          "expression": "sad",
+          "action": "bounce",
+          "speaking": true
+        }
+      ],
+      "reactionShot": true,
+      "dialogue": {
+        "speaker": "rishi",
+        "text": "जब भी हम पूजा या तपस्या करने बैठते हैं,",
+        "start": 63.65,
+        "end": 66.2,
+        "emotion": "sad",
+        "intensity": 1.0
+      }
+    },
+    {
+      "id": "s24",
+      "start": 66.5,
+      "end": 70.3,
+      "image": "assets/24-flashback-army.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "wide",
+      "transition": "fade",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": 14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "fire",
+        "smoke",
+        "embers"
+      ],
+      "sfx": [
+        "fire",
+        "drums"
+      ],
+      "actionBeats": [
+        "flashback army destroys yagya",
+        "sages flee"
+      ],
+      "characters": [
+        {
+          "id": "kaalvakra",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "attack",
+          "expression": "angry",
+          "action": "walk",
+          "speaking": false
+        },
+        {
+          "id": "rishi",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "scared",
+          "expression": "sad",
+          "action": "run",
+          "speaking": true
+        }
+      ],
+      "reactionShot": true,
+      "dialogue": {
+        "speaker": "rishi",
+        "text": "वह अपनी सेना के साथ आकर सब कुछ नष्ट कर देता है।",
+        "start": 66.75,
+        "end": 70.0,
+        "emotion": "sad",
+        "intensity": 1.0
+      }
+    },
+    {
+      "id": "s25",
+      "start": 70.3,
+      "end": 73.2,
+      "image": "assets/25-plea-power.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "closeup",
+      "transition": "cut",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.09,
+        "panX": -14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [],
+      "sfx": [],
+      "actionBeats": [
+        "kneels pleading",
+        "looks up"
+      ],
+      "characters": [
+        {
+          "id": "rishi",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "pray",
+          "expression": "sad",
+          "action": "crouch",
+          "speaking": true
+        }
+      ],
+      "dialogue": {
+        "speaker": "rishi",
+        "text": "उसकी ताकत के सामने कोई नहीं टिक पा रहा।",
+        "start": 70.55,
+        "end": 72.9,
+        "emotion": "sad",
+        "intensity": 1.0
+      }
+    },
+    {
+      "id": "s26",
+      "start": 73.2,
+      "end": 75.8,
+      "image": "assets/26-plea-protect.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "wide",
+      "transition": "fade",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": 14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "divine",
+        "glow"
+      ],
+      "sfx": [
+        "bell"
+      ],
+      "actionBeats": [
+        "all sages bow low",
+        "krishna above them"
+      ],
+      "characters": [
+        {
+          "id": "rishi",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "pray",
+          "expression": "sad",
+          "action": "crouch",
+          "speaking": true
+        },
+        {
+          "id": "krishna",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "idle",
+          "expression": "neutral",
+          "action": "bounce",
+          "speaking": false
+        }
+      ],
+      "dialogue": {
+        "speaker": "rishi",
+        "text": "अब आप ही हमारी रक्षा कर सकते हैं।",
+        "start": 73.45,
+        "end": 75.5,
+        "emotion": "sad",
+        "intensity": 1.0
+      }
+    },
+    {
+      "id": "s27",
+      "start": 75.8,
+      "end": 81.2,
+      "image": "assets/27-krishna-promise.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "closeup",
+      "transition": "cut",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.09,
+        "panX": -14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "glow",
+        "divine"
+      ],
+      "sfx": [
+        "chime"
+      ],
+      "actionBeats": [
+        "blessing palm raised",
+        "calm reassuring smile"
+      ],
+      "characters": [
+        {
+          "id": "krishna",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "raise",
+          "expression": "happy",
+          "action": "bounce",
+          "speaking": true
+        }
+      ],
+      "dialogue": {
+        "speaker": "krishna",
+        "text": "आप सभी चिंता मत कीजिए। अब उस असुर का आतंक ज्यादा दिन तक नहीं चलेगा।",
+        "start": 76.05,
+        "end": 80.9,
+        "emotion": "warm",
+        "intensity": 1.0
+      }
+    },
+    {
+      "id": "s28",
+      "start": 81.2,
+      "end": 86.2,
+      "image": "assets/28-krishna-rises.jpg",
+      "imageFocusY": 0.42,
+      "background": "battlefield",
+      "framing": "medium",
+      "transition": "pop",
+      "camera": {
+        "zoom0": 1.04,
+        "zoom1": 1.13,
+        "panX": 14,
+        "panY": -8,
+        "shake": 0
+      },
+      "fx": [
+        "divine",
+        "glow",
+        "sparkles"
+      ],
+      "sfx": [
+        "conch",
+        "drum"
+      ],
+      "actionBeats": [
+        "rises from throne",
+        "gazes toward distant mountains"
+      ],
+      "characters": [
+        {
+          "id": "krishna",
+          "x0": 0.38,
+          "x1": 0.44,
+          "ground0": 0.86,
+          "ground1": 0.86,
+          "scale": 0.55,
+          "facing": 1,
+          "pose": "raise",
+          "expression": "neutral",
+          "action": "walk",
+          "speaking": true
+        }
+      ],
+      "dialogue": {
+        "speaker": "krishna",
+        "text": "मैं जल्द ही उसका अंत करूंगा।",
+        "start": 81.45,
+        "end": 85.9,
+        "emotion": "warm",
+        "intensity": 1.0
+      }
+    }
+  ]
+}

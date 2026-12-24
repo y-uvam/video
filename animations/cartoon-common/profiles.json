@@ -1,0 +1,42 @@
+{
+ "_comment": "Episode profiles: one word in episode.json (\"profile\": \"kids\" | \"mythology\" | \"dark-reel\") sets grade, subtitle style, pacing target, music mood and FX intensity defaults in cartoon_engine.js + scripts/build_voice.py. Any field can be overridden per episode (grade, musicMood, subtitleColor...).",
+ "dark-reel": {
+  "filmGrain": 0.1,
+  "fxIntensity": 1.25,
+  "grade": "dark-cinematic",
+  "hookColor": "#ffd9a0",
+  "maxShotSeconds": 3.0,
+  "musicMood": "dark-pulse",
+  "paletteNote": "Dark vibe, strong rim light, glow bursts on key lines, subtitles shown once.",
+  "subtitleColor": "#f5ead2",
+  "subtitleHighlight": "#ffb347",
+  "vignette": 0.52,
+  "fps": 30
+ },
+ "kids": {
+  "filmGrain": 0.0,
+  "fxIntensity": 1.15,
+  "grade": "kids-vibrant",
+  "hookColor": "#ffe9a8",
+  "maxShotSeconds": 3.2,
+  "musicMood": "kids-cheerful",
+  "paletteNote": "Bright, warm, friendly. Big expressions, emotion icons, comedic holds.",
+  "subtitleColor": "#ffffff",
+  "subtitleHighlight": "#ffd93b",
+  "vignette": 0.22,
+  "fps": 30
+ },
+ "mythology": {
+  "filmGrain": 0.04,
+  "fxIntensity": 1.0,
+  "grade": "mythology-natural",
+  "hookColor": "#ffe9a8",
+  "maxShotSeconds": 3.5,
+  "musicMood": "mythology-epic",
+  "paletteNote": "Natural muted colours, cinematic light, divine glow, no neon saturation.",
+  "subtitleColor": "#ffffff",
+  "subtitleHighlight": "#f2d080",
+  "vignette": 0.34,
+  "fps": 30
+ }
+}

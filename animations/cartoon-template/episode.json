@@ -1,0 +1,569 @@
+{
+  "characters": {
+    "anjana": {
+      "accent": "#e5b95c",
+      "bun": true,
+      "cloth": "#93597a",
+      "eyeColor": "#2a1608",
+      "hair": "#1d120c",
+      "name": "माता अंजना",
+      "outfit": "#7a4a63",
+      "sari": true,
+      "skin": "#d9a06b",
+      "tilak": true
+    },
+    "hanuman": {
+      "accent": "#e5b95c",
+      "child": true,
+      "cloth": "#8c3b24",
+      "crown": true,
+      "eyeColor": "#2a1608",
+      "hair": "#241610",
+      "name": "बाल हनुमान",
+      "outfit": "#b3542e",
+      "skin": "#c98a5a",
+      "tail": true,
+      "tilak": true
+    },
+    "surya": {
+      "accent": "#ffd97a",
+      "cloth": "#a34e1c",
+      "crown": true,
+      "eyeColor": "#3a1e08",
+      "hair": "#3a1e08",
+      "name": "सूर्य देव",
+      "outfit": "#c46a24",
+      "skin": "#e0a458",
+      "sunHalo": true,
+      "tilak": true
+    }
+  },
+  "cliffhanger": "फिर इंद्र देव ने क्या किया? Part 2 में देखो!",
+  "duration": 28.0,
+  "endCard": {
+    "start": 25.4,
+    "text": "आगे क्या हुआ? PART 2 जल्द!"
+  },
+  "height": 1920,
+  "hook": {
+    "end": 2.2,
+    "start": 0.0,
+    "text": "बाल हनुमान ने सूरज को आम समझ लिया!"
+  },
+  "id": "bal-hanuman-suraj-part1",
+  "part": 1,
+  "partLabel": "PART 1",
+  "route": "C",
+  "shots": [
+    {
+      "actionBeats": [
+        "points at sun",
+        "tail curls with excitement"
+      ],
+      "background": "forest_dawn",
+      "camera": {
+        "panX": 0,
+        "panY": -8,
+        "zoom0": 1.04,
+        "zoom1": 1.1
+      },
+      "characters": [
+        {
+          "action": "bounce",
+          "expression": "surprised",
+          "facing": 1,
+          "ground0": 0.82,
+          "ground1": 0.82,
+          "id": "hanuman",
+          "pose": "point",
+          "scale": 0.42,
+          "speaking": true,
+          "x0": 0.38,
+          "x1": 0.42,
+          "emotion": "question"
+        }
+      ],
+      "dialogue": {
+        "end": 2.7,
+        "speaker": "hanuman",
+        "start": 0.15,
+        "text": "माँ! देखो, आसमान में कितना बड़ा आम है!",
+        "emotion": "surprised",
+        "intensity": 1.15
+      },
+      "end": 2.8,
+      "fx": [
+        "sparkles"
+      ],
+      "id": "s01-hook-point",
+      "start": 0.0,
+      "transition": "pop",
+      "framing": "closeup"
+    },
+    {
+      "actionBeats": [
+        "mother steps in",
+        "raises hand to stop him"
+      ],
+      "background": "forest_dawn",
+      "camera": {
+        "panX": -10,
+        "panY": 0,
+        "zoom0": 1.02,
+        "zoom1": 1.07
+      },
+      "characters": [
+        {
+          "action": "walk",
+          "expression": "sad",
+          "facing": 1,
+          "ground0": 0.84,
+          "ground1": 0.84,
+          "id": "anjana",
+          "pose": "point",
+          "scale": 0.52,
+          "speaking": true,
+          "x0": 0.3,
+          "x1": 0.34
+        },
+        {
+          "action": "bounce",
+          "expression": "happy",
+          "facing": -1,
+          "ground0": 0.84,
+          "ground1": 0.84,
+          "id": "hanuman",
+          "pose": "idle",
+          "scale": 0.42,
+          "speaking": false,
+          "x0": 0.68,
+          "x1": 0.68
+        }
+      ],
+      "dialogue": {
+        "end": 5.45,
+        "speaker": "anjana",
+        "start": 2.95,
+        "text": "नहीं बेटा, वह आम नहीं, सूर्य देव हैं!",
+        "emotion": "sad",
+        "intensity": 0.95
+      },
+      "end": 5.6,
+      "fx": [],
+      "id": "s02-mother-warns",
+      "start": 2.8,
+      "transition": "cut",
+      "framing": "medium"
+    },
+    {
+      "actionBeats": [
+        "determined face",
+        "crouches to jump"
+      ],
+      "background": "forest_dawn",
+      "camera": {
+        "panX": 8,
+        "panY": -6,
+        "zoom0": 1.08,
+        "zoom1": 1.14
+      },
+      "characters": [
+        {
+          "action": "crouch",
+          "expression": "angry",
+          "facing": 1,
+          "ground0": 0.83,
+          "ground1": 0.83,
+          "id": "hanuman",
+          "pose": "point",
+          "scale": 0.46,
+          "speaking": true,
+          "x0": 0.5,
+          "x1": 0.5,
+          "emotion": "anger"
+        }
+      ],
+      "dialogue": {
+        "end": 8.25,
+        "speaker": "hanuman",
+        "start": 5.75,
+        "text": "मुझे भूख लगी है! मैं अभी उसे खाकर आता हूँ!",
+        "emotion": "angry",
+        "intensity": 1.15
+      },
+      "end": 8.4,
+      "fx": [
+        "sparkles"
+      ],
+      "id": "s03-hungry-decision",
+      "start": 5.6,
+      "transition": "whip",
+      "framing": "reaction"
+    },
+    {
+      "actionBeats": [
+        "leaps off ground",
+        "arms reach upward"
+      ],
+      "background": "forest_dawn",
+      "camera": {
+        "panX": 0,
+        "panY": 18,
+        "shake": 5,
+        "zoom0": 1.05,
+        "zoom1": 1.16
+      },
+      "characters": [
+        {
+          "action": "fly",
+          "expression": "happy",
+          "facing": 1,
+          "ground0": 0.84,
+          "ground1": 0.52,
+          "id": "hanuman",
+          "pose": "raise",
+          "scale": 0.44,
+          "speaking": false,
+          "x0": 0.42,
+          "x1": 0.6
+        }
+      ],
+      "dialogue": {
+        "end": 10.9,
+        "speaker": "narrator",
+        "start": 8.55,
+        "text": "और बाल हनुमान आसमान की ओर उड़ चले!",
+        "emotion": "warm",
+        "intensity": 0.95
+      },
+      "end": 11.0,
+      "fx": [
+        "impact",
+        "speed_lines"
+      ],
+      "id": "s04-leap",
+      "reactionShot": true,
+      "start": 8.4,
+      "transition": "cut",
+      "framing": "medium"
+    },
+    {
+      "actionBeats": [
+        "flies across clouds",
+        "tail streams behind"
+      ],
+      "background": "sky_divine",
+      "camera": {
+        "panX": -22,
+        "panY": 10,
+        "zoom0": 1.03,
+        "zoom1": 1.12
+      },
+      "characters": [
+        {
+          "action": "fly",
+          "expression": "happy",
+          "facing": 1,
+          "ground0": 0.66,
+          "ground1": 0.56,
+          "id": "hanuman",
+          "pose": "raise",
+          "scale": 0.44,
+          "speaking": true,
+          "x0": 0.3,
+          "x1": 0.62
+        }
+      ],
+      "dialogue": {
+        "end": 13.4,
+        "speaker": "hanuman",
+        "start": 11.3,
+        "text": "रुको आम! मैं आ रहा हूँ!",
+        "emotion": "happy",
+        "intensity": 0.95
+      },
+      "end": 14.0,
+      "fx": [
+        "speed_lines",
+        "sparkles"
+      ],
+      "id": "s05-flying-sky",
+      "start": 11.0,
+      "transition": "fade",
+      "framing": "medium"
+    },
+    {
+      "actionBeats": [
+        "surya recoils",
+        "hanuman closes in"
+      ],
+      "background": "sky_divine",
+      "camera": {
+        "panX": 10,
+        "panY": -8,
+        "zoom0": 1.06,
+        "zoom1": 1.12
+      },
+      "characters": [
+        {
+          "action": "float",
+          "expression": "surprised",
+          "facing": -1,
+          "ground0": 0.62,
+          "ground1": 0.6,
+          "id": "surya",
+          "pose": "scared",
+          "scale": 0.5,
+          "speaking": true,
+          "x0": 0.76,
+          "x1": 0.76,
+          "emotion": "question"
+        },
+        {
+          "action": "fly",
+          "expression": "happy",
+          "facing": 1,
+          "ground0": 0.7,
+          "ground1": 0.66,
+          "id": "hanuman",
+          "pose": "raise",
+          "scale": 0.4,
+          "speaking": false,
+          "x0": 0.24,
+          "x1": 0.3
+        }
+      ],
+      "dialogue": {
+        "end": 16.65,
+        "speaker": "surya",
+        "start": 14.15,
+        "text": "अरे! यह छोटा वानर मेरी ओर क्यों आ रहा है?",
+        "emotion": "surprised",
+        "intensity": 1.15
+      },
+      "end": 16.8,
+      "fx": [
+        "glow"
+      ],
+      "id": "s06-surya-surprised",
+      "start": 14.0,
+      "transition": "cut",
+      "framing": "reaction"
+    },
+    {
+      "actionBeats": [
+        "reaches to grab",
+        "sun glow flares"
+      ],
+      "background": "sky_divine",
+      "camera": {
+        "panX": 0,
+        "panY": 0,
+        "shake": 6,
+        "zoom0": 1.1,
+        "zoom1": 1.2
+      },
+      "characters": [
+        {
+          "action": "fly",
+          "expression": "angry",
+          "facing": 1,
+          "ground0": 0.68,
+          "ground1": 0.62,
+          "id": "hanuman",
+          "pose": "attack",
+          "scale": 0.46,
+          "speaking": true,
+          "x0": 0.36,
+          "x1": 0.46,
+          "emotion": "anger"
+        },
+        {
+          "action": "float",
+          "expression": "surprised",
+          "facing": -1,
+          "ground0": 0.6,
+          "ground1": 0.58,
+          "id": "surya",
+          "pose": "scared",
+          "scale": 0.48,
+          "speaking": false,
+          "x0": 0.8,
+          "x1": 0.84,
+          "emotion": "question"
+        }
+      ],
+      "dialogue": {
+        "end": 19.2,
+        "speaker": "hanuman",
+        "start": 17.0,
+        "text": "बस! अब तुम मेरे हाथ में हो!",
+        "emotion": "angry",
+        "intensity": 1.15
+      },
+      "end": 19.4,
+      "fx": [
+        "glow",
+        "impact"
+      ],
+      "id": "s07-almost-grab",
+      "start": 16.8,
+      "transition": "pop",
+      "framing": "medium"
+    },
+    {
+      "actionBeats": [
+        "waves both arms",
+        "looks up worried"
+      ],
+      "background": "forest_dawn",
+      "camera": {
+        "panX": 12,
+        "panY": -10,
+        "zoom0": 1.03,
+        "zoom1": 1.09
+      },
+      "characters": [
+        {
+          "action": "bounce",
+          "expression": "sad",
+          "facing": 1,
+          "ground0": 0.84,
+          "ground1": 0.84,
+          "id": "anjana",
+          "pose": "wave",
+          "scale": 0.54,
+          "speaking": true,
+          "x0": 0.5,
+          "x1": 0.5
+        }
+      ],
+      "dialogue": {
+        "end": 22.0,
+        "speaker": "anjana",
+        "start": 19.6,
+        "text": "हनुमान! वापस आओ बेटा!",
+        "emotion": "sad",
+        "intensity": 0.95
+      },
+      "end": 22.2,
+      "fx": [],
+      "id": "s08-mother-calls",
+      "start": 19.4,
+      "transition": "whip",
+      "framing": "medium"
+    },
+    {
+      "actionBeats": [
+        "thunder impact frame",
+        "hanuman freezes mid-air"
+      ],
+      "background": "sky_divine",
+      "camera": {
+        "panX": 0,
+        "panY": 6,
+        "shake": 8,
+        "zoom0": 1.05,
+        "zoom1": 1.15
+      },
+      "characters": [
+        {
+          "action": "float",
+          "expression": "surprised",
+          "facing": 1,
+          "ground0": 0.66,
+          "ground1": 0.68,
+          "id": "hanuman",
+          "pose": "scared",
+          "scale": 0.45,
+          "speaking": true,
+          "x0": 0.44,
+          "x1": 0.44,
+          "emotion": "question"
+        },
+        {
+          "action": "float",
+          "expression": "angry",
+          "facing": -1,
+          "ground0": 0.58,
+          "ground1": 0.58,
+          "id": "surya",
+          "pose": "point",
+          "scale": 0.46,
+          "speaking": false,
+          "x0": 0.8,
+          "x1": 0.8,
+          "emotion": "anger"
+        }
+      ],
+      "dialogue": {
+        "end": 24.6,
+        "speaker": "hanuman",
+        "start": 22.5,
+        "text": "यह गड़गड़ाहट कैसी है?",
+        "emotion": "surprised",
+        "intensity": 1.15
+      },
+      "end": 25.4,
+      "fx": [
+        "impact",
+        "speed_lines",
+        "glow"
+      ],
+      "id": "s09-thunder-cliffhanger",
+      "start": 22.2,
+      "transition": "cut",
+      "framing": "reaction"
+    },
+    {
+      "actionBeats": [
+        "folds hands",
+        "end card rises in safe zone"
+      ],
+      "background": "sky_divine",
+      "camera": {
+        "panX": 0,
+        "panY": -6,
+        "zoom0": 1.08,
+        "zoom1": 1.13
+      },
+      "characters": [
+        {
+          "action": "float",
+          "expression": "sad",
+          "facing": 1,
+          "ground0": 0.7,
+          "ground1": 0.72,
+          "id": "hanuman",
+          "pose": "pray",
+          "scale": 0.44,
+          "speaking": false,
+          "x0": 0.42,
+          "x1": 0.42
+        }
+      ],
+      "dialogue": {
+        "end": 27.9,
+        "speaker": "narrator",
+        "start": 25.55,
+        "text": "फिर इंद्र देव ने क्या किया? Part 2 में देखो!",
+        "emotion": "warm",
+        "intensity": 0.95
+      },
+      "end": 28.0,
+      "fx": [
+        "sparkles",
+        "glow"
+      ],
+      "id": "s10-end-card",
+      "reactionShot": true,
+      "start": 25.4,
+      "transition": "fade",
+      "framing": "wide"
+    }
+  ],
+  "title": "बाल हनुमान और सूरज",
+  "width": 1080,
+  "profile": "mythology",
+  "followHook": "Follow करो — Part 2 जल्द!"
+}

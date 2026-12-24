@@ -1,7 +1,7 @@
 {
   "name": "video",
   "version": "1.0.0",
-  "description": "",
+  "description": "Cartoon episode engine: HyperFrames + canvas rigs + Hindi voice pipeline",
   "main": "index.js",
   "scripts": {
     "doctor": "hyperframes doctor",
@@ -10,7 +10,10 @@
     "render": "./scripts/animate.sh render starter",
     "cut": "./scripts/cut.sh",
     "caption": "./scripts/caption.sh",
-    "voiceover": "./scripts/voiceover.sh"
+    "voiceover": "./scripts/voiceover.sh",
+    "make": "./scripts/make_episode.sh",
+    "qc": "python3 scripts/qc_episode.py",
+    "new": "./scripts/new_episode.sh"
   },
   "keywords": [],
   "author": "",
@@ -18,5 +21,8 @@
   "type": "commonjs",
   "dependencies": {
     "hyperframes": "^0.10.56"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.2.1"
   }
 }

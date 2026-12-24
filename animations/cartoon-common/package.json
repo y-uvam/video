@@ -1,0 +1,6 @@
+{
+  "name": "cartoon-common",
+  "private": true,
+  "type": "module",
+  "description": "Shared frame-by-frame cartoon engine, character/voice/profile presets."
+}

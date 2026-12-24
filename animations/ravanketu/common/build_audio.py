@@ -13,6 +13,8 @@ Usage:
   python build_audio.py <part_dir>/script.json
 """
 import json
+import os
+import shutil
 import subprocess
 import sys
 import wave
@@ -20,7 +22,34 @@ from pathlib import Path
 import numpy as np
 
 SR = 48000
-EDGE_TTS = "/Users/yuvam/Documents/Video/.venv/bin/edge-tts"
+
+
+def _find_edge_tts() -> str:
+    """Resolve edge-tts without hardcoded machine paths.
+
+    Order: $EDGE_TTS_BIN, repo .venv (animations/ravanketu/common -> repo root),
+    then PATH. Run ./setup.sh if none is found.
+    """
+    env_bin = os.environ.get("EDGE_TTS_BIN")
+    if env_bin and Path(env_bin).exists():
+        return env_bin
+    repo_root = Path(__file__).resolve().parents[3]
+    for candidate in (
+        repo_root / ".venv" / "bin" / "edge-tts",
+        repo_root / ".venv" / "Scripts" / "edge-tts.exe",
+    ):
+        if candidate.exists():
+            return str(candidate)
+    found = shutil.which("edge-tts")
+    if found:
+        return found
+    raise SystemExit(
+        "edge-tts not found. Run ./setup.sh from the repo root "
+        "(creates .venv with edge-tts), or set EDGE_TTS_BIN."
+    )
+
+
+EDGE_TTS = _find_edge_tts()
 
 # Locked voice cast & per-character studio mastering (zero harsh robot artifacts)
 VOICE_CAST = {
@@ -57,12 +86,38 @@ VOICE_CAST = {
 }
 
 
+def _load_shared_voice_cast() -> None:
+    """Merge animations/cartoon-common/voice_cast.json over the built-in cast.
+
+    This is the generalized cartoon cast (kaalvakra, brahma, hanuman, child,
+    anjana, surya, ...). Ravanketu speakers keep working unchanged; shared
+    entries with the same name intentionally win so voices stay locked
+    across series. Hindi dialogue/narration only.
+    """
+    cast_path = Path(__file__).resolve().parents[2] / "cartoon-common" / "voice_cast.json"
+    if not cast_path.exists():
+        return
+    shared = json.loads(cast_path.read_text(encoding="utf-8"))
+    for name, cfg in shared.items():
+        if name.startswith("_"):
+            continue
+        VOICE_CAST[name] = cfg
+
+
+_load_shared_voice_cast()
+
+
 def smoothstep(e0, e1, x):
     u = np.clip((x - e0) / (e1 - e0), 0.0, 1.0)
     return u * u * (3.0 - 2.0 * u)
 
 
 def synth_line(speaker, text, out_wav: Path):
+    if speaker not in VOICE_CAST:
+        raise SystemExit(
+            f"Unknown speaker '{speaker}'. Known cast: {', '.join(sorted(VOICE_CAST))}. "
+            "Add the character to animations/cartoon-common/voice_cast.json."
+        )
     cfg = VOICE_CAST[speaker]
     raw_mp3 = out_wav.with_suffix(".raw.mp3")
     if not raw_mp3.exists() or raw_mp3.stat().st_size < 1000:
