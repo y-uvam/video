@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="hi" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Ravanketu — Part 3: Krishna's Arrival</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #050308; }
+      #root, .clip, #scene-canvas { display: block; width: 1080px; height: 1920px; position: absolute; inset: 0; }
+    </style>
+    <script src="./common/gsap.min.js"></script>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="47.54" data-width="1080" data-height="1920">
+      <div id="stage" class="clip" data-start="0" data-duration="47.54" data-track-index="0">
+        <canvas id="scene-canvas" width="1080" height="1920"></canvas>
+      </div>
+    </div>
+    <script type="module">
+      import { mountEpisode } from './common/render_episode.js';
+      mountEpisode({
+        partLabel: 'PART 3',
+        title: "Krishna's Arrival",
+        endLabel: 'TO BE CONTINUED • PART 4',
+        duration: 47.54,
+        seamTime: 23.4,
+        seed: 303,
+        shots: [
+          { src: './assets/p3_01_dwarka_city.jpg',    start: 0.0,  end: 12.6, z0: 1.03, z1: 1.14, y0: 16,  y1: -18, fx: 'sparkles' },
+          { src: './assets/p3_krishna_portrait.jpg',  start: 12.6, end: 23.4, z0: 1.04, z1: 1.13, y0: 8,   y1: -12, fx: 'divine_blue' },
+          { src: './assets/p3_ravanketu_smirk.jpg',   start: 23.4, end: 30.8, z0: 1.04, z1: 1.15, x0: -10, x1: 10,  fx: 'purple_aura', shake: 5 },
+          { src: './assets/p3_krishna_chakra.jpg',    start: 30.8, end: 39.2, z0: 1.03, z1: 1.14, y0: 10,  y1: -14, fx: 'chakra_spin', shake: 4 },
+          { src: './assets/p3_setting_sun_idea.jpg',  start: 39.2, end: 47.54,z0: 1.03, z1: 1.15, y0: 6,   y1: -10, fx: 'golden_aura' },
+        ],
+      });
+    </script>
+  </body>
+</html>

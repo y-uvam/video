@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="hi" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Ravanketu — Part 5: The Final Battle</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #050308; }
+      #root, .clip, #scene-canvas { display: block; width: 1080px; height: 1920px; position: absolute; inset: 0; }
+    </style>
+    <script src="./common/gsap.min.js"></script>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="44.00" data-width="1080" data-height="1920">
+      <div id="stage" class="clip" data-start="0" data-duration="44.00" data-track-index="0">
+        <canvas id="scene-canvas" width="1080" height="1920"></canvas>
+      </div>
+    </div>
+    <script type="module">
+      import { mountEpisode } from './common/render_episode.js';
+      mountEpisode({
+        partLabel: 'PART 5',
+        title: 'The Final Battle',
+        endLabel: 'THE END • DHARMA TRIUMPHS',
+        duration: 44.00,
+        seamTime: 21.0,
+        seed: 505,
+        shots: [
+          { src: './assets/p4_power_fading.jpg',     start: 0.0,  end: 9.0,  z0: 1.03, z1: 1.15, y0: 8,   y1: -14, fx: 'purple_aura', shake: 6 },
+          { src: './assets/p3_krishna_chakra.jpg',   start: 9.0,  end: 21.0, z0: 1.03, z1: 1.16, y0: 10,  y1: -14, fx: 'chakra_spin', shake: 5 },
+          { src: './assets/p5_victory_scene.jpg',    start: 21.0, end: 31.6, z0: 1.03, z1: 1.14, y0: 10,  y1: -12, fx: 'golden_aura' },
+          { src: './assets/p5_peace_returns.jpg',    start: 31.6, end: 38.2, z0: 1.03, z1: 1.12, y0: 6,   y1: -8,  fx: 'sparkles' },
+          { src: './assets/p3_krishna_portrait.jpg', start: 38.2, end: 44.00,z0: 1.02, z1: 1.10, y0: 4,   y1: -8,  fx: 'golden_aura' },
+        ],
+      });
+    </script>
+  </body>
+</html>

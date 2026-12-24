@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="hi" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Ravanketu — Part 1: The Dangerous Boon</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #050308; }
+      #root, .clip, #scene-canvas { display: block; width: 1080px; height: 1920px; position: absolute; inset: 0; }
+    </style>
+    <script src="./common/gsap.min.js"></script>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="52.87" data-width="1080" data-height="1920">
+      <div id="stage" class="clip" data-start="0" data-duration="52.87" data-track-index="0">
+        <canvas id="scene-canvas" width="1080" height="1920"></canvas>
+      </div>
+    </div>
+    <script type="module">
+      import { mountEpisode } from './common/render_episode.js';
+      mountEpisode({
+        partLabel: 'PART 1',
+        title: 'The Dangerous Boon',
+        endLabel: 'TO BE CONTINUED • PART 2',
+        duration: 52.87,
+        seamTime: 20.5,
+        seed: 101,
+        shots: [
+          { src: './assets/p1_01_mountain_tapasya.jpg', start: 0.0,  end: 20.6, z0: 1.03, z1: 1.15, y0: 12,  y1: -24, fx: 'purple_aura' },
+          { src: './assets/p1_02_shiva_appears.jpg',    start: 20.6, end: 32.5, z0: 1.04, z1: 1.13, y0: -18, y1: 16,  fx: 'divine_blue' },
+          { src: './assets/p1_03_boon_energy.jpg',      start: 32.5, end: 43.2, z0: 1.03, z1: 1.15, y0: 0,   y1: -18, fx: 'golden_aura' },
+          { src: './assets/p1_04_cliffhanger_laugh.jpg',start: 43.2, end: 52.87,z0: 1.02, z1: 1.16, y0: 8,   y1: -14, fx: 'purple_aura', shake: 6 },
+        ],
+      });
+    </script>
+  </body>
+</html>

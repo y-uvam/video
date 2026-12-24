@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="hi" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Ravanketu — Part 2: The Rise of Ravanketu</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #050308; }
+      #root, .clip, #scene-canvas { display: block; width: 1080px; height: 1920px; position: absolute; inset: 0; }
+    </style>
+    <script src="./common/gsap.min.js"></script>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="49.78" data-width="1080" data-height="1920">
+      <div id="stage" class="clip" data-start="0" data-duration="49.78" data-track-index="0">
+        <canvas id="scene-canvas" width="1080" height="1920"></canvas>
+      </div>
+    </div>
+    <script type="module">
+      import { mountEpisode } from './common/render_episode.js';
+      mountEpisode({
+        partLabel: 'PART 2',
+        title: 'The Rise of Ravanketu',
+        endLabel: 'TO BE CONTINUED • PART 3',
+        duration: 49.78,
+        seamTime: 22.0,
+        seed: 202,
+        shots: [
+          { src: './assets/p2_01_kingdom_attack.jpg',  start: 0.0,  end: 11.2, z0: 1.03, z1: 1.14, y0: 10,  y1: -18, fx: 'fire', shake: 5 },
+          { src: './assets/p2_02_army_march.jpg',      start: 11.2, end: 22.0, z0: 1.04, z1: 1.15, x0: -12, x1: 12,  fx: 'embers' },
+          { src: './assets/p2_03_yajna_destroyed.jpg', start: 22.0, end: 30.8, z0: 1.03, z1: 1.14, y0: -10, y1: 14,  fx: 'purple_aura', shake: 6 },
+          { src: './assets/p2_04_devyani_rishi.jpg',   start: 30.8, end: 40.5, z0: 1.04, z1: 1.12, y0: 12,  y1: -12, fx: 'sparkles' },
+          { src: './assets/p2_05_sky_challenge.jpg',   start: 40.5, end: 49.78,z0: 1.03, z1: 1.16, y0: 10,  y1: -16, fx: 'purple_aura', shake: 5 },
+        ],
+      });
+    </script>
+  </body>
+</html>

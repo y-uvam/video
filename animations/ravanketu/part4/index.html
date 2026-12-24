@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="hi" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Ravanketu — Part 4: The Secret of His Power</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #050308; }
+      #root, .clip, #scene-canvas { display: block; width: 1080px; height: 1920px; position: absolute; inset: 0; }
+    </style>
+    <script src="./common/gsap.min.js"></script>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="47.50" data-width="1080" data-height="1920">
+      <div id="stage" class="clip" data-start="0" data-duration="47.50" data-track-index="0">
+        <canvas id="scene-canvas" width="1080" height="1920"></canvas>
+      </div>
+    </div>
+    <script type="module">
+      import { mountEpisode } from './common/render_episode.js';
+      mountEpisode({
+        partLabel: 'PART 4',
+        title: 'The Secret of His Power',
+        endLabel: 'TO BE CONTINUED • PART 5',
+        duration: 47.50,
+        seamTime: 23.3,
+        seed: 404,
+        shots: [
+          { src: './assets/p4_clouds_weaken.jpg',    start: 0.0,  end: 9.8,  z0: 1.03, z1: 1.13, y0: 12,  y1: -14, fx: 'rain_storm' },
+          { src: './assets/p2_04_devyani_rishi.jpg', start: 9.8,  end: 16.0, z0: 1.04, z1: 1.11, y0: 6,   y1: -8,  fx: 'sparkles' },
+          { src: './assets/p3_setting_sun_idea.jpg', start: 16.0, end: 23.3, z0: 1.03, z1: 1.13, y0: 6,   y1: -12, fx: 'golden_aura' },
+          { src: './assets/p4_cave_scene.jpg',       start: 23.3, end: 37.2, z0: 1.03, z1: 1.14, y0: -8,  y1: 14,  fx: 'divine_blue' },
+          { src: './assets/p4_power_fading.jpg',     start: 37.2, end: 47.50,z0: 1.03, z1: 1.16, y0: 10,  y1: -14, fx: 'purple_aura', shake: 5 },
+        ],
+      });
+    </script>
+  </body>
+</html>
