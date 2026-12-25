@@ -16,7 +16,15 @@ audio/soundtrack.* when present, and writes:
     export/<ep>-720x1280.mp4         chat/phone copy
     export/<ep>-contact-sheet.png    one frame per shot
 Camera/FX are polish only — drawings carry the motion (see
-docs/ANIME_CARTOON_PIPELINE.md). Run scripts/qc_episode.py first.
+docs/ANIME_CARTOON_PIPELINE.md).
+
+HARD GATE: before rendering, this script counts the ACTUAL frame files
+per shot and REFUSES (exit nonzero, nothing rendered) if any action shot
+has < 12 drawings/sec, dialogue/idle < 8/sec, frame numbers are missing,
+or total drawings < planned in episode.json. Zoom/pan on stills is not a
+substitute for drawings. The ONLY override is --allow-slideshow, reserved
+for deliberate picture-Reels that Yuvam explicitly asked for — never for
+anything called a cartoon. Run scripts/preflight_anime.py after each shot.
 """
 import json
 import re
@@ -26,6 +34,8 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from preflight_anime import analyze_episode, print_report  # noqa: E402
 FRAME_RE = re.compile(r"frame_(\d+)\.(png|jpe?g|webp)$", re.I)
 
 
@@ -106,15 +116,39 @@ def build_subtitles(cfg: dict, tmp: Path) -> Path | None:
 
 
 def main() -> int:
-    if len(sys.argv) < 2:
+    argv = sys.argv[1:]
+    allow_slideshow = "--allow-slideshow" in argv
+    argv = [a for a in argv if a != "--allow-slideshow"]
+    if not argv:
         print(__doc__)
         return 2
-    arg = sys.argv[1]
+    arg = argv[0]
     ep_json = Path(arg) if arg.endswith(".json") else ROOT / "animations" / arg / "episode.json"
     if not ep_json.exists():
         raise SystemExit(f"episode.json not found: {ep_json}")
     cfg = json.loads(ep_json.read_text(encoding="utf-8"))
     ep_dir = ep_json.parent
+
+    # HARD GATE — count real drawings on disk; refuse slideshows.
+    gate = analyze_episode(ep_json)
+    print_report(gate)
+    if not gate["pass"]:
+        if not allow_slideshow:
+            print("\n" + "=" * 72)
+            print("ASSEMBLY REFUSED — this is a SLIDESHOW, not a cartoon.")
+            print("Generate the missing drawings listed above (12/sec action,")
+            print("8/sec dialogue), run scripts/preflight_anime.py until PASS,")
+            print("then assemble. Shorten the scene, never cut drawings.")
+            print("If image generation cannot make sequential frames or hit a")
+            print("limit: STOP and report to Yuvam. Delivering this slideshow")
+            print("instead is a FAILURE, not a fallback.")
+            print("=" * 72)
+            return 3
+        print("\n" + "!" * 72)
+        print("WARNING: --allow-slideshow override used. Output is a")
+        print("picture-Reel/slideshow and must NEVER be presented to Yuvam")
+        print("as a cartoon. Only valid if he explicitly asked for one.")
+        print("!" * 72 + "\n")
     name = cfg.get("id") or ep_dir.name
     fps = int(cfg.get("fps") or 24)
     export = ROOT / "export"

@@ -29,6 +29,40 @@ every next frame from **previous frame + sheet**, prompt only the small pose
 change (templates in `skills/anime-cartoon/SKILL.md`). Locked style string
 verbatim from `animations/cartoon-common/anime_style.json`.
 
+## ⛔ MANDATORY FIRST TEST — ONE SHOT ONLY (2.5s, 30 drawings)
+
+Do NOT start with the 10s/114-drawing prompt below. On 2026-12-25 an agent
+given the full prompt still delivered a slideshow. Prove the system on ONE
+shot first, show Yuvam, and stop. Only after he approves shot01 do you run
+the 10s version.
+
+```
+Read AGENTS.md, docs/ANIME_CARTOON_PIPELINE.md and skills/anime-cartoon/SKILL.md
+in this repo and follow them exactly, including the HARD GATE section.
+ONE-SHOT TEST ONLY: Panchmukhi Hanuman vs Asura, underground kingdom.
+Do NOT make a full video. Do NOT generate any shot except shot01.
+
+- Scaffold: ./scripts/new_episode.sh panchmukhi-10s anime
+- Character sheet FIRST: Hanuman (incl. Panchmukhi form: Hanuman centre,
+  Narasimha, Garuda, Varaha, Hayagriva faces) and the Asura (purple sword),
+  plus one underground-kingdom background plate. Lock designs/colours/outfits.
+- Locked style string + negative prompt VERBATIM from
+  animations/cartoon-common/anime_style.json in every image prompt.
+- shot01 ONLY: 0-2.5s action, exactly 30 drawings (12/sec): asura swings
+  purple sword in an arc, Hanuman lands into frame, blocks with forearm,
+  sparks. Anticipation -> swing -> clash -> strain, pose changing a little
+  in EVERY drawing. Save frames/shot01/frame_001.png ... frame_030.png.
+- Generate SEQUENTIALLY: frame N from frame N-1 + character sheet as
+  references; prompt only the small pose change; identical framing and
+  background. No zoom/pan/lightning instead of drawings.
+- Then STOP. Show me: (1) the shot01 contact sheet, (2) the output of
+  python3 scripts/preflight_anime.py panchmukhi-10s --shot shot01
+  (must PASS: 30/30 drawings, 12.0/sec, no missing frames).
+- Do not assemble a video, do not generate shot02-05, until I approve.
+- If your image tool cannot use previous-frame references or hits a limit,
+  STOP and tell me exactly that. Delivering a slideshow instead is a failure.
+```
+
 ## Practical first test — 10s version, 114 drawings
 
 Do this first. It proves the system on Yuvam's laptop/Antigravity in one sitting.

@@ -41,20 +41,30 @@ A cartoon is **many drawings**, not a few beautiful posters with zoom.
    4–6 expressions, locked colours, outfit, jewellery, weapons. Save in
    `animations/<ep>/character-sheet/`. Also generate **background plates**
    (empty locations) into `animations/<ep>/backgrounds/`.
-3. **Generate frames shot by shot, sequentially.** Frame N is generated using
+3. **CHECKPOINT — one shot first, then STOP.** Generate ONLY shot01.
+   Build its contact sheet, run
+   `python3 scripts/preflight_anime.py <ep> --shot shot01`, show Yuvam both,
+   and STOP for his approval before generating any other shot. State the
+   total drawing count for the whole episode before generating shot01.
+4. **Generate remaining frames shot by shot, sequentially.** After each shot,
+   `preflight_anime.py <ep> --shot <id>` must PASS before the next shot. Frame N is generated using
    **frame N-1 + the character sheet as references**. The prompt describes only
    the **small pose change** from the previous frame. Identical framing and
    background within a shot unless the plan says the camera moves.
    Save as `animations/<ep>/frames/shotNN/frame_001.png`, `frame_002.png`, …
-4. **Consistency check per shot.** Build a contact sheet of the shot; reject and
+5. **Consistency check per shot.** Build a contact sheet of the shot; reject and
    regenerate any frame where face, design, outfit, colours or background drift.
    Do not assemble a shot with a drifted frame in it.
-5. **QC gate.** `python3 scripts/qc_episode.py animations/<ep>/episode.json`
+6. **QC gate.** `python3 scripts/qc_episode.py animations/<ep>/episode.json`
    must PASS (drawings/sec, max hold, frame gaps, hook, Hindi dialogue).
-6. **Assemble.** `./scripts/assemble_frames.sh <ep>` — ffmpeg only: holds each
+7. **Assemble — ONLY via `./scripts/assemble_frames.sh`.** `./scripts/assemble_frames.sh <ep>` — ffmpeg only: holds each
    drawing 2 frames at 24fps, secondary camera move + FX, safe-zone subtitles,
    voice/music/SFX, renders 1080×1920 + 720×1280 + contact sheet into `export/`.
-7. **Inspect + publish copy.** Open the contact sheet, check movement poses,
+   The assembler counts real frame files and REFUSES to render a slideshow
+   (exit nonzero, nothing rendered). Never render via any other path to
+   dodge it; `--allow-slideshow` is only for a picture-Reel Yuvam explicitly
+   requested, never for a cartoon.
+8. **Inspect + publish copy.** Open the contact sheet, check movement poses,
    subtitles in safe zone, hook/end hook. Give Yuvam title/caption/pinned comment.
 
 ## Prompt templates (copy verbatim, fill placeholders)
@@ -111,3 +121,31 @@ cinematography, {STYLE_STRING}. Negative: {NEGATIVE_PROMPT}
   If a shot has < 8 drawings/sec it is a slideshow — say so, do not ship it
   as a cartoon.
 - No text/watermark inside generated frames; subtitles are added in assembly.
+
+## Troubleshooting — "it generated a slideshow again"
+
+If the output is a few posters with zoom/FX, you skipped something. Check
+in this order and say which one it was:
+
+- [ ] Did you state the total drawing count before generating? (114 for 10s)
+- [ ] Did you generate shot01 ONLY and stop for Yuvam's approval?
+- [ ] Did `preflight_anime.py` PASS after every shot (12/sec action, 8/sec
+      dialogue, no missing frame numbers)?
+- [ ] Did you assemble ONLY via `./scripts/assemble_frames.sh` — it refuses
+      slideshows, so a rendered slideshow means you used another path.
+- [ ] Did you add zoom/pan/lightning to stills instead of generating the
+      in-between drawings? That is the slideshow, whatever it looks like.
+
+**If your image tool only generates standalone posters** (no reference-image
+input): do NOT fall back to a slideshow. First try: character sheet +
+identical prompt text every frame, changing ONLY the pose-delta sentence,
+same seed/style settings if the tool exposes them; verify drift on the
+contact sheet and regenerate drifted frames. Do not generate pose grids /
+sprite sheets and slice them — poses drift and slicing breaks framing.
+If frames still drift or the tool cannot keep the design: STOP, show Yuvam
+the shot01 contact sheet + preflight output, and report the tool limit
+plainly. A blocked report is success; a slideshow delivery is failure.
+
+**If generation hits a limit mid-episode:** stop, report shots/drawings done
+vs remaining (preflight prints the exact missing frame numbers), and resume
+later from the same episode folder. Never cut drawings/sec to "finish".

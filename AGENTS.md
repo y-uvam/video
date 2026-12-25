@@ -4,6 +4,36 @@ This repo makes **vertical 2D cartoon episodes** for Instagram Reels / YouTube S
 (Overthinker Stories). The reference quality bar is Kaalvakra Part 1 (~7,500 Instagram
 views): characters who visibly **act, move, express and speak** in one continuous story.
 
+## ⛔ HARD GATE — slideshow delivery is a FAILURE (read before anything)
+
+On 2026-12-25 an agent was given the anime-painted rules and STILL delivered
+a slideshow. Docs alone did not stop it, so the code now refuses — and these
+rules bind you regardless of what any prompt says:
+
+1. **State the total drawing count BEFORE generating anything** (e.g.
+   "10s = 114 drawings") and wait if Yuvam has not approved that count.
+2. **ONE SHOT FIRST, then STOP.** Generate only shot01, build its contact
+   sheet, run `python3 scripts/preflight_anime.py <ep> --shot shot01`, show
+   Yuvam the contact sheet + preflight output, and STOP for his approval
+   before generating any remaining shot. No exceptions, no "finishing the
+   whole video first to save time".
+3. **After EVERY shot:** `python3 scripts/preflight_anime.py <ep> --shot <id>`
+   must PASS before you start the next shot. It lists the exact missing
+   frame numbers — generate those, in order.
+4. **Assembly ONLY via `./scripts/assemble_frames.sh <ep>`.** It counts real
+   frame files and REFUSES to render below 12 drawings/sec (action) /
+   8/sec (dialogue). Never render through any other path (your own ffmpeg,
+   HyperFrames, a video editor, an image-to-video tool) to dodge the gate.
+   Never add zoom/pan/lightning/glow to stills as a substitute for drawings.
+   `--allow-slideshow` exists ONLY for a picture-Reel Yuvam explicitly asked
+   for; using it for a "cartoon" request is a failure.
+5. **If your image tool cannot generate sequential reference frames**
+   (frame N from frame N-1 + character sheet), or generation hits a limit:
+   **STOP and report exactly that** — which shots/drawings are done, which
+   remain, what the tool cannot do. Delivering a slideshow instead is a
+   FAILURE, not a fallback. Yuvam would rather hear "blocked" than receive
+   another slideshow.
+
 > **DEFAULT route = ANIME-PAINTED frame-by-frame cartoon** (Yuvam, 2026-12-25:
 > "I want it to look exactly like cartoons"). When image generation is available
 > (Antigravity etc.), act as an animation studio: character sheet first, then
@@ -113,7 +143,8 @@ Schema for every field: `docs/EPISODE_SCHEMA.md`.
 4. **QC gate** — `python3 scripts/qc_episode.py animations/<ep>/episode.json` must PASS
    (slideshow, shot variety, transitions, expression↔emotion, consistency, loudness).
 5. **Generate + build** — anime route: character sheet → background plates →
-   frames shot by shot (sequential prompting) → contact-sheet check per shot →
+   frames ONE shot → contact sheet + `preflight_anime.py --shot shot01` → STOP for
+   Yuvam's approval → remaining shots, preflight PASS after each →
    `./scripts/assemble_frames.sh <name>`. Rig fallback: `./scripts/make_episode.sh <name>` runs QC → Hindi voice
    (emotion rate/pitch, ducked music, SFX, loudness) → render 1080×1920 + 720×1280
    (HyperFrames if working, else deterministic canvas fallback) → contact sheet →
