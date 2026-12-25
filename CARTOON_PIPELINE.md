@@ -1,5 +1,13 @@
 # Cartoon Pipeline — Proper Animated Episodes (Not Slideshows)
 
+> **DEFAULT ROUTE (2026-12-25): ANIME-PAINTED frame-by-frame.**
+> Painted anime drawings on twos (12 drawings/sec action, 8/sec dialogue,
+> 24fps), character sheet first, sequential frame generation.
+> **Read `docs/ANIME_CARTOON_PIPELINE.md` + `skills/anime-cartoon/SKILL.md` first.**
+> The rig system below is the **fallback** for when no image generation is
+> available — real movement, flat look. Never present rigs or slideshows as
+> the painted cartoon Yuvam asked for.
+
 **Problem this fixes:** the Ravanketu parts were 44–53s videos built from only
 4–5 still images with Ken Burns zoom. That is a slideshow, however nice the art.
 Cartoons (Doraemon/Shinchan style, and Kaalvakra Part 1) work because characters
@@ -9,7 +17,7 @@ Cartoons (Doraemon/Shinchan style, and Kaalvakra Part 1) work because characters
 true video-generation model. This repo has HyperFrames + FFmpeg + Edge TTS +
 Whisper — no image/video model. So pick the route by what tool is available:
 
-## DEFAULT route — frame-by-frame rig cartoon (how real cartoons are made)
+## FALLBACK route — frame-by-frame rig cartoon (no image generation available)
 
 Yuvam's requirement (2026-12-24): complete cartoon flow like Doraemon — many
 images joined so it looks like a real cartoon. The math: **30fps => 10s = 300

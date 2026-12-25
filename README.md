@@ -1,15 +1,15 @@
 # Video Engine
 
-> **Making cartoon episodes? Start here:** `AGENTS.md` (master rules),
-> `CARTOON_PIPELINE.md` (3 routes: video model / image keyframes / code rigs,
-> plus the paste-ready Antigravity prompt), and
-> `skills/cartoon-episode/SKILL.md` (step-by-step skill + prompt templates).
-> New episode in two commands:
-> `./scripts/new_episode.sh <name> [kids|mythology|dark-reel]` then edit
-> `episode.json`, then `./scripts/make_episode.sh <name>` — QC gate → Hindi
-> voice → render 1080×1920 + 720×1280 → contact sheet → verify → publish copy.
-> QC rejects slideshows and enforces shot variety, transitions, expression
-> match and loudness, so every episode ships at the same quality bar.
+> **Making cartoon episodes? Start here:** `AGENTS.md` (master rules), then
+> **`docs/ANIME_CARTOON_PIPELINE.md` + `skills/anime-cartoon/SKILL.md` — the
+> DEFAULT anime-painted route**: painted drawings on twos (12/sec action,
+> 8/sec dialogue, 24fps), character sheet first, sequential frame generation,
+> `./scripts/new_episode.sh <name> anime` → generate frames →
+> `python3 scripts/qc_episode.py animations/<name>/episode.json` →
+> `./scripts/assemble_frames.sh <name>`. Worked example:
+> `docs/examples/panchmukhi-hanuman.md`. Flat rig route
+> (`CARTOON_PIPELINE.md`, `skills/cartoon-episode/SKILL.md`) is fallback only
+> when no image generation is available. QC rejects slideshows on both routes.
 
 Local, open-source video production stack set up with:
 

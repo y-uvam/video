@@ -116,3 +116,15 @@ checks format, shot count/length, hook ≤2s, close-up/reaction presence,
 transition variety, dialogue coverage, expression↔emotion match, character
 consistency fields, profile validity, follow hook, Part + cliffhanger,
 Hindi dialogue, and audio loudness when a soundtrack exists.
+
+
+## Anime-painted route (`"route": "anime-painted"`, DEFAULT)
+
+Full rules: `docs/ANIME_CARTOON_PIPELINE.md`. Episode fields: `fps: 24`,
+`drawingsPerSecond: 12`, `characters.<id>.sheet` + `.design` (locked),
+shots with `actionType` (`action|fight|transformation|impact|dialogue|idle`),
+`framesDir` (`frames/shotNN`), `drawings` (planned count), `camera`
+(`static|push-in|pull-out|shake`), `poseProgression`, optional `dialogue`.
+QC enforces >=12 drawings/sec in action types, >=8 in dialogue/idle,
+max hold 0.35s in action, no frame gaps, no single-image shots.
+Assemble with `./scripts/assemble_frames.sh <name>`.

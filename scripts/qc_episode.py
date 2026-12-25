@@ -6,6 +6,10 @@ Usage:
     python3 scripts/qc_episode.py animations/ravanketu/part1/script.json   (legacy)
 
 Checks (see AGENTS.md anti-slideshow hard rules):
+  - ANIME-PAINTED gate (route "anime-painted", DEFAULT cartoon route):
+    action/fight/transformation/impact >= 12 unique drawings/sec,
+    dialogue/idle >= 8/sec, no drawing held > 0.35s in action,
+    no frame-number gaps, single-image shots FAIL as slideshow
   - FRAME-MOTION gate: fps >= 24, frames = duration x fps, every character
     has key poses / a cycle / an action so joints move in every second;
     no static hold > 0.5s except a declared impact freeze; image-keyframe
@@ -47,6 +51,120 @@ def load(path: Path) -> dict:
         print(f"FAIL  cannot read {path}: {exc}")
         sys.exit(1)
 
+# --- Anime-painted route: painted drawings on twos, the DEFAULT cartoon ---
+ANIME_MIN_DPS = {"action": 12, "fight": 12, "transformation": 12,
+                 "impact": 12, "dialogue": 8, "idle": 8}
+ANIME_MAX_HOLD = 0.35
+
+
+def anime_qc(cfg, path, shots, duration, ok, warn, fail):
+    """Painted frame-by-frame gate. A few posters + zoom must FAIL here."""
+    import re as _re
+    w, h = cfg.get("width"), cfg.get("height")
+    if (w, h) == (1080, 1920):
+        ok("vertical 1080x1920")
+    else:
+        fail(f"format is {w}x{h}, expected vertical 1080x1920")
+    fps = int(cfg.get("fps") or 24)
+    if fps == 24:
+        ok("anime timeline 24fps (drawings held 2 frames = on twos)")
+    elif fps >= 24:
+        warn(f"fps {fps}: anime-painted standard is 24fps timeline")
+    else:
+        fail(f"fps {fps} < 24 — anime timeline must be 24fps")
+    hook = cfg.get("hook") or {}
+    hook_text = hook.get("text") if isinstance(hook, dict) else hook
+    hook_start = float(hook.get("start", 0)) if isinstance(hook, dict) else 0
+    if hook_text and hook_start <= 2.0:
+        ok(f"hook in first 2s: {hook_text}")
+    else:
+        fail("no hook text starting within the first 2 seconds")
+    if cfg.get("part") or cfg.get("partLabel"):
+        ok(f"Part stated ({cfg.get('partLabel') or cfg.get('part')})")
+    elif cfg.get("standalone"):
+        ok("standalone episode (no Part number needed)")
+    else:
+        fail("missing Part number (part / partLabel, or standalone: true)")
+    if cfg.get("cliffhanger") or (cfg.get("endCard") or {}).get("text") or cfg.get("followHook"):
+        ok("cliffhanger / follow hook present")
+    else:
+        fail("missing cliffhanger / followHook")
+
+    chars_def = cfg.get("characters") or {}
+    total_drawings = 0
+    for i, shot in enumerate(shots):
+        sid = shot.get("id", f"shot{i + 1}")
+        start, end = float(shot.get("start", 0)), float(shot.get("end", 0))
+        length = end - start
+        if length <= 0:
+            fail(f"{sid}: end <= start")
+            continue
+        if length > 4.0:
+            fail(f"{sid}: {length:.1f}s shot > 4s — split into 2-4s shots, one action each")
+        if shot.get("image"):
+            fail(f"{sid}: SLIDESHOW — single image shot. Anime-painted episodes are "
+                 "frame sequences (frames/shotNN/frame_###.png), never one poster + zoom.")
+        action_type = shot.get("actionType") or "action"
+        min_dps = ANIME_MIN_DPS.get(action_type)
+        if min_dps is None:
+            fail(f"{sid}: unknown actionType '{action_type}' "
+                 f"(use {'/'.join(ANIME_MIN_DPS)})")
+            min_dps = 12
+        # Count real drawings on disk when the folder exists; declared
+        # "drawings" only counts at planning stage (folder not generated yet).
+        frames_dir = path.parent / shot.get("framesDir", f"frames/{sid}")
+        drawings = None
+        if frames_dir.is_dir():
+            nums = sorted(int(m.group(1)) for f in frames_dir.iterdir()
+                          if (m := _re.search(r"frame_(\d+)\.(png|jpe?g|webp)$", f.name, _re.I)))
+            drawings = len(nums)
+            if nums and nums != list(range(nums[0], nums[0] + len(nums))):
+                missing = sorted(set(range(nums[0], nums[-1] + 1)) - set(nums))
+                fail(f"{sid}: frame numbering gaps, missing {missing[:8]} — "
+                     "every drawing in the sequence must exist")
+        elif shot.get("drawings"):
+            drawings = int(shot["drawings"])
+            warn(f"{sid}: frames folder not generated yet — QC using declared "
+                 f"{drawings} drawings (planning stage)")
+        if not drawings:
+            fail(f"{sid}: no drawings found (framesDir {shot.get('framesDir')}) — "
+                 "generate the frame sequence first")
+            continue
+        total_drawings += drawings
+        dps = drawings / length
+        hold = length / drawings
+        if dps >= min_dps:
+            ok(f"{sid}: {drawings} drawings / {length:.1f}s = {dps:.1f}/sec "
+               f"({action_type}, min {min_dps})")
+        else:
+            fail(f"{sid}: SLIDESHOW — {drawings} drawings / {length:.1f}s = {dps:.1f} "
+                 f"drawings/sec, {action_type} needs >= {min_dps}/sec. "
+                 "Shorten the scene, never cut drawings.")
+        if action_type in ("action", "fight", "transformation", "impact") and hold > ANIME_MAX_HOLD:
+            fail(f"{sid}: one drawing held {hold:.2f}s > {ANIME_MAX_HOLD}s during "
+                 f"{action_type} — frozen poster, not animation")
+        for cid in shot.get("characters") or []:
+            cid = cid.get("id") if isinstance(cid, dict) else cid
+            d = chars_def.get(cid)
+            if not d:
+                fail(f"{sid}: character '{cid}' has no locked design entry under characters")
+            elif not (d.get("sheet") or d.get("design")):
+                fail(f"{sid}: character '{cid}' missing sheet/design lock — "
+                     "character sheet first, then frames")
+        dlg = shot.get("dialogue") or {}
+        if dlg.get("text") and not DEVANAGARI.search(dlg["text"]):
+            fail(f"{sid}: dialogue has no Hindi (Devanagari) — Hindi dialogue only")
+    if duration and total_drawings:
+        ok(f"total {total_drawings} unique drawings for {duration:.0f}s "
+           f"({total_drawings / duration:.1f}/sec average)")
+    profile = cfg.get("profile")
+    if profile in ("kids", "mythology", "dark-reel"):
+        ok(f"profile preset: {profile}")
+    elif profile:
+        fail(f"unknown profile '{profile}' (use kids / mythology / dark-reel)")
+    else:
+        warn("no profile set — add profile: mythology for grade/music defaults")
+
 
 def main() -> int:
     if len(sys.argv) < 2:
@@ -85,6 +203,11 @@ def main() -> int:
 
     if not duration and shots:
         duration = max(float(s.get("end", 0)) for s in shots)
+
+    # Anime-painted is the DEFAULT cartoon route: painted drawings on twos.
+    if cfg.get("route") == "anime-painted":
+        anime_qc(cfg, path, shots, duration, ok, warn, fail)
+        return report(path, oks, warns, fails)
 
     # Format
     w, h = cfg.get("width"), cfg.get("height")

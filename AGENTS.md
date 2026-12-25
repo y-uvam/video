@@ -4,18 +4,25 @@ This repo makes **vertical 2D cartoon episodes** for Instagram Reels / YouTube S
 (Overthinker Stories). The reference quality bar is Kaalvakra Part 1 (~7,500 Instagram
 views): characters who visibly **act, move, express and speak** in one continuous story.
 
-> **Honest framing:** Kaalvakra Part 1 was made with a true video-generation model.
-> This repo (HyperFrames + FFmpeg + Edge TTS + Whisper) has **no image/video model**.
-> Never claim slideshow output is "animation". Always state which route you used.
+> **DEFAULT route = ANIME-PAINTED frame-by-frame cartoon** (Yuvam, 2026-12-25:
+> "I want it to look exactly like cartoons"). When image generation is available
+> (Antigravity etc.), act as an animation studio: character sheet first, then
+> **painted anime drawings on twos** — 12 unique drawings/sec in action,
+> 8/sec minimum in dialogue/idle, 24fps timeline, shots of 2–4s, frame N
+> generated from frame N-1 + character sheet. 10s = 80–120 drawings,
+> 30s = 240–360. **Shorten the scene, never cut drawings.**
+> Read `docs/ANIME_CARTOON_PIPELINE.md` + `skills/anime-cartoon/SKILL.md` FIRST
+> for mythology/anime/action requests. Locked style:
+> `animations/cartoon-common/anime_style.json`. Worked example:
+> `docs/examples/panchmukhi-hanuman.md`.
 >
-> **DEFAULT route = frame-by-frame rig cartoon** (Yuvam, 2026-12-24): key poses
-> + cycles authored per character, engine inbetweens every joint on every frame
-> at 30fps default (10s = 300 frames, ~33s = 1000 frames — the "1000 images" flow,
-> drawn by one locked rig so consistency never breaks). Image-keyframe shots
-> (Route B) are **slideshow-risk, not default** — Yuvam rejected them; QC fails
-> them unless `"allowKeyframeMode": true` is set explicitly. Route A (video
-> model) remains the painted-quality option when generation is available.
-> See `CARTOON_PIPELINE.md`.
+> **Flat vector rigs are FALLBACK ONLY** (no image generation available):
+> key poses + cycles inbetweened at 30fps (`CARTOON_PIPELINE.md`). Never
+> silently substitute flat rigs for a painted-anime request. Image-keyframe
+> slideshows (few posters + zoom/FX) are **banned as "cartoon"** — Yuvam
+> rejected them twice; QC fails them. Route A (video model) remains an option
+> when generation is available. Always state which route + exact drawing/clip
+> count before generating.
 
 ## Non-negotiable style rules
 
@@ -97,14 +104,17 @@ Schema for every field: `docs/EPISODE_SCHEMA.md`.
 ## Workflow order (mandatory — best every time, do not skip steps)
 
 1. **Script** — Hindi, hook line in first 2s, one clear beat per shot, cliffhanger end.
-2. **Scaffold + shot list** — `./scripts/new_episode.sh <name> [kids|mythology|dark-reel]`,
-   then write `episode.json` (profile, transitions, ≥1 close-up/reaction shot,
-   dialogue emotion tags, follow hook).
+2. **Scaffold + shot list** — `./scripts/new_episode.sh <name> anime` (DEFAULT
+   painted route), then write `episode.json`: 2–4s shots, `actionType` +
+   drawings per shot (action 12/sec, dialogue 8/sec), pose progression, camera.
+   Rig fallback only: `./scripts/new_episode.sh <name> [kids|mythology|dark-reel]`.
 3. **Character bible** — lock designs/palettes (`animations/cartoon-common/characters.json`);
    reuse across episodes. Voice cast: `animations/cartoon-common/voice_cast.json`.
 4. **QC gate** — `python3 scripts/qc_episode.py animations/<ep>/episode.json` must PASS
    (slideshow, shot variety, transitions, expression↔emotion, consistency, loudness).
-5. **One-command build** — `./scripts/make_episode.sh <name>` runs QC → Hindi voice
+5. **Generate + build** — anime route: character sheet → background plates →
+   frames shot by shot (sequential prompting) → contact-sheet check per shot →
+   `./scripts/assemble_frames.sh <name>`. Rig fallback: `./scripts/make_episode.sh <name>` runs QC → Hindi voice
    (emotion rate/pitch, ducked music, SFX, loudness) → render 1080×1920 + 720×1280
    (HyperFrames if working, else deterministic canvas fallback) → contact sheet →
    ffprobe/loudness verify → publish copy in `export/`.

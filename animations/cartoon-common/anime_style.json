@@ -1,0 +1,27 @@
+{
+  "_comment": "LOCKED style preset for the DEFAULT anime-painted cartoon route. Copy styleString and negativePrompt VERBATIM into every image prompt of an episode. Changing wording between frames changes the art style between frames.",
+  "route": "anime-painted",
+  "timelineFps": 24,
+  "drawingsPerSecond": {
+    "action": 12,
+    "fight": 12,
+    "transformation": 12,
+    "impact": 12,
+    "dialogue": 8,
+    "idle": 8,
+    "_note": "Anime 'on twos': 12 unique drawings/sec held 2 frames each on a 24fps timeline. NEVER below 8 unique drawings in any second of character action. 10s Reel = 80-120 drawings; 30s = 240-360 drawings."
+  },
+  "maxHoldSecondsAction": 0.35,
+  "shotSeconds": { "min": 2, "max": 4 },
+  "format": { "width": 1080, "height": 1920, "aspect": "9:16 vertical" },
+  "styleString": "premium theatrical Japanese anime movie, stunning hand-drawn 2D anime aesthetic, extremely detailed anime character design and facial expression, beautiful cinematic anime background with rich environmental detail, professional anime movie-quality cel shading, detailed hair, fur, armour, jewellery and clothing, dramatic lighting, deep shadows, atmospheric depth, beautiful colour grading, epic composition and cinematic framing, beautifully animated magical energy, fire, lightning, smoke and explosions, anime-style speed lines and impact frames, vertical 9:16",
+  "negativePrompt": "no 3D CGI, no photorealism, no live action, no plastic-looking characters, no flat children's cartoon, no cheap animation, no slideshow, no static poster pose, no low-detail background, no text, no subtitles, no watermark, no logo, no extra limbs, no extra fingers, no character design change, no outfit change, no face change",
+  "rules": [
+    "Character sheet FIRST (front, side, expressions, locked colours/outfit) + background plates, before any frame.",
+    "Every frame prompt references the character sheet AND the previous frame; prompt only the SMALL pose change.",
+    "Identical framing and background within a shot unless the shot plan says the camera moves.",
+    "Shorten the scene, never cut drawings: if the drawing count is too high, make a shorter video.",
+    "Reject and regenerate any frame where face, design, outfit or colours drift. Contact-sheet check per shot before assembly.",
+    "Camera pan/zoom and FX overlays are SECONDARY polish only; they never replace drawings."
+  ]
+}

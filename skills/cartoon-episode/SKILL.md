@@ -1,4 +1,9 @@
 ---
+
+> **FALLBACK ROUTE.** The DEFAULT cartoon route is anime-painted
+> (`skills/anime-cartoon/SKILL.md`, `docs/ANIME_CARTOON_PIPELINE.md`): painted
+> drawings on twos when image generation is available. Use this flat rig
+> skill only when no image generation is available, and tell Yuvam so.
 name: cartoon-episode
 description: Produce a vertical 2D cartoon episode (Hindi, 1080x1920) that is genuinely animated — acting/speaking characters, not a slideshow — via video-model clips, image-model keyframes, or code-drawn canvas rigs.
 ---
